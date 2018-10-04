@@ -1,4 +1,5 @@
-## Projeto VegFood  
+## App BeVegan  
+
 **Histórico de Revisão**
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
@@ -14,7 +15,7 @@
 3. [Pesquisa de Mercado](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#3-pesquisa-de-mercado)
 4. [Stakeholders](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#4-stakeholders)
 5. [Técnicas para Levantamento de Requisitos](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#5-t%C3%A9cnicas-para-levantamento-de-requisitos)
-
+6. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#5-t%C3%A9cnicas-para-levantamento-de-requisitos)
 
  # 1. Justificativa
 
@@ -51,4 +52,13 @@ Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro est
 # 5. Técnicas para Levantamento de Requisitos
 
 2 Workshop's 🥇  - Um voltado para os usuários e outro para os estabelecimentos(empresários).
-Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break.  
+Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break. 
+
+## 6. Referência Bibliográfica
+
+* **¹** SVB. **Pesquisa de Mercado**. Disponível em <[https://www.svb.org.br/vegetarianismo1/mercado-vegetariano](https://www.svb.org.br/vegetarianismo1/mercado-vegetariano)> Acesso em 02/09/2018
+
+* **²** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
+
+* **³** Blog VegSite. **8 aplicativos que facilitam a vida de quem é vegano**. Disponível em <[http://blog.vegasite.com.br/8-aplicativos-que-facilitam-vida-de-quem-e-vegano/](http://blog.vegasite.com.br/8-aplicativos-que-facilitam-vida-de-quem-e-vegano/)> Acesso em 02/09/2018
+
