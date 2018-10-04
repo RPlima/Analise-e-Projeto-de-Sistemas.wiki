@@ -59,9 +59,9 @@ Nestes workshop's ocorrerá um brainstorming  com os participantes além de um q
 
 ## 6. Referência Bibliográfica
 
-* **¹** SVB. **Pesquisa de Mercado**. Disponível em <[https://www.svb.org.br/vegetarianismo1/mercado-vegetariano](https://www.svb.org.br/vegetarianismo1/mercado-vegetariano)> Acesso em 02/09/2018
+* **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
 
-* **²** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
+* **²** SVB. **Pesquisa de Mercado**. Disponível em <[https://www.svb.org.br/vegetarianismo1/mercado-vegetariano](https://www.svb.org.br/vegetarianismo1/mercado-vegetariano)> Acesso em 02/09/2018
 
 * **³** Blog VegSite. **8 aplicativos que facilitam a vida de quem é vegano**. Disponível em <[http://blog.vegasite.com.br/8-aplicativos-que-facilitam-vida-de-quem-e-vegano/](http://blog.vegasite.com.br/8-aplicativos-que-facilitam-vida-de-quem-e-vegano/)> Acesso em 02/09/2018
 
