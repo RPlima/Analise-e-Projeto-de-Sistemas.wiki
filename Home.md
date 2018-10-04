@@ -11,8 +11,8 @@
  
 1. [Justificativa](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#1-justificativa)
 2. [Concorrentes](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#2-concorrentes)
-3. [Pesquisa de Mercado](https://github.com/ekfuji/ProjetoDisciplinar/wiki#3-pesquisa-de-mercado)
-4. [Stakeholders](https://github.com/ekfuji/ProjetoDisciplinar/wiki#4-stakeholders)
+3. [Pesquisa de Mercado](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#3-pesquisa-de-mercado)
+4. [Stakeholders](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#4-stakeholders)
 5. [Técnicas para Levantamento de Requisitos](https://github.com/ekfuji/ProjetoDisciplinar/wiki#5-produto-do-projeto)
 
 
