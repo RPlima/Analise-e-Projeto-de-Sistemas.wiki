@@ -16,3 +16,13 @@
 <p align="justify">No Brasil, 14% da população se declara vegetariana, segundo pesquisa do IBOPE Inteligência conduzida em abril de 2018.
 
 Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro este percentual sobe para 16%. A estatística representa um crescimento de 75% em relação a 2012, quando a mesma pesquisa indicou que a proporção da população brasileira nas regiões metropolitanas que se declarava vegetariana era de 8% . Hoje, isto representa quase 30 milhões de brasileiros que se declaram adeptos a esta opção alimentar – um número maior do que as populações de toda a Austrália e Nova Zelândia juntas.</p>
+
+**Stakeholders**
+* Usuários
+* Restaurantes/Estabelecimentos 
+* Comércio/Artesãos
+ 
+**Técnicas para levantamento de Requisitos**
+
+2 Workshop's 🥇  - Um voltado para os usuários e outro para os estabelecimentos(empresários).
+Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break.  
