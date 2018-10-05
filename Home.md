@@ -57,7 +57,7 @@ Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro est
 2 Workshop's 🥇  - Um voltado para os usuários e outro para os estabelecimentos(empresários).
 Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break. 
 
-## 6. Referência Bibliográfica
+# 6. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
 
