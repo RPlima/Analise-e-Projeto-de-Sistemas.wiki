@@ -15,7 +15,7 @@
 3. [Pesquisa de Mercado](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#3-pesquisa-de-mercado)
 4. [Stakeholders](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#4-stakeholders)
 5. [Técnicas para Levantamento de Requisitos](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#5-t%C3%A9cnicas-para-levantamento-de-requisitos)
-6. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-t%C3%A9cnicas-para-levantamento-de-requisitos)
+6. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica)
 
  # 1. Justificativa
 
