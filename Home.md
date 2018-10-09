@@ -1,4 +1,4 @@
-## App BeVegan  
+## App BeVegan
 
 **Histórico de Revisão**
 
@@ -29,7 +29,7 @@
 
  # 2. Concorrentes
 
-<p aling="justify"> Havia uma grande concorrência localizada em Curitiba com um app mobile conhecido como BeVeg, esse software foi criado em 2015 porém já está desativado por falta de investimento. Portanto, não há uma única concorrência focada somente em alimentos veganos. Há existência de outros app's mas não são focados na venda dos alimentos veganos como<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">³</a>:
+<p aling="justify"> Havia uma grande concorrência localizada em Curitiba com um app mobile conhecido como BeVegan, esse software foi criado em 2015 porém já está desativado por falta de investimento. Portanto, não há uma única concorrência focada somente em alimentos veganos. Há existência de outros app's mas não são focados na venda dos alimentos veganos como<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">³</a>:
 
 - VegSafe
 - Receitas Veganas
