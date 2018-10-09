@@ -4,9 +4,10 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-02/09/2018 | 0.1      | Inicio do Projeto |  Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-02/09/2018 | 0.2      | Definição da Justificativa, Concorrentes e a Pesquisa de Mercado | Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-03/09/2018 | 0.3      | Elucidação das Técnicas de Levantamentos de Requisitos e Estabelecimentos dos Stakeholders| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+02/10/2018 | 0.1      | Inicio do Projeto |  Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+02/10/2018 | 0.2      | Definição da Justificativa, Concorrentes e a Pesquisa de Mercado | Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+03/10/2018 | 0.3      | Elucidação das Técnicas de Levantamentos de Requisitos e Estabelecimentos dos Stakeholders| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+09/10/2018 | 0.4      | Definição da Apresentação dos WorkShops e criação dos questionários para os Clientes e Estabelecimentos| Bianca Forbeci, Elaine Pelizari, Raphael Lima. 
 
 ## Sumário
  
