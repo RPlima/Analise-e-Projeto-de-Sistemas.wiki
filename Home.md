@@ -15,7 +15,9 @@
 3. [Pesquisa de Mercado](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#3-pesquisa-de-mercado)
 4. [Stakeholders](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#4-stakeholders)
 5. [Técnicas para Levantamento de Requisitos](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#5-t%C3%A9cnicas-para-levantamento-de-requisitos)
-6. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica)
+6. [Requisitos](https://github.com/ekfuji/ProjetoDisciplinar/wiki#11-stakeholders-partes-interessadas)    
+  6.1. [Requisitos Funcionais](https://github.com/ekfuji/ProjetoDisciplinar/wiki#611-requisitos-funcionais) 
+7. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica)
 
  # 1. Justificativa
 
@@ -54,10 +56,14 @@ Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro est
 
 # 5. Técnicas para Levantamento de Requisitos
 
-2 Workshop's 🥇  - Um voltado para os usuários e outro para os estabelecimentos(empresários).
+2 Workshop's - Um voltado para os usuários e outro para os estabelecimentos(empresários).
 Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break. 
 
-## 6. Referência Bibliográfica
+# 6.Requisitos
+   ## 6.1.Requisitos Funcionais
+
+
+## 7. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
 
