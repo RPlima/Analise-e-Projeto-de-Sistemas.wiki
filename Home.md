@@ -71,3 +71,7 @@ Nestes workshop's ocorrerá um brainstorming  com os participantes além de um q
 
 * **³** Blog VegSite. **8 aplicativos que facilitam a vida de quem é vegano**. Disponível em <[http://blog.vegasite.com.br/8-aplicativos-que-facilitam-vida-de-quem-e-vegano/](http://blog.vegasite.com.br/8-aplicativos-que-facilitam-vida-de-quem-e-vegano/)> Acesso em 02/09/2018
 
+
+* Link destinado aos clientes googleForms https://docs.google.com/forms/d/1g5Rco71vK8Xa-V9TRsysSOnZvVHOlJJCrTSRdMuET8A/edit
+
+* Link destinado aos investidores\estabelecimentos o googleForms https://goo.gl/forms/q3ZW7Osrin8ApU7L2
