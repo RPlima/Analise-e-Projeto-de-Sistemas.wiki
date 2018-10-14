@@ -74,7 +74,7 @@ Nestes workshop's ocorrerá um brainstorming  com os participantes além de um q
   - O sistema terá o banco de dados feito em SQL.
   - Um relatório de vendas, por estabelecimento, será feito todo final de semana.
   - Os dados do banco de dados serão armazenados na nuvem pela Azure.
-  - 
+ 
 ## 7. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
