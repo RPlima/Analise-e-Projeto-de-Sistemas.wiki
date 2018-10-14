@@ -1,4 +1,4 @@
-## App BeVegan
+## App VegFood
 
 **Histórico de Revisão**
 
@@ -24,13 +24,13 @@
 
 <p aling="justify">
   O número de veganos cresceu consideravelmente nos últimos anos, porém existem grandes dificuldades em encontrar opções de alimentações, mesmo quando os locais especializados existem nem chegam ao conhecimento de todos.
- O projeto BeVegan será um app que tem por finalidade atingir o nicho de mercado que está em alta. Além disso, promover uma alimentação mais saudável e um convívio mais Humano com os outros seres vivos em nosso planeta. Através desta ferramenta os restaurantes conveniados poderão receber, confirmar e despachar pedidos feitos através do app e da web. Já os usuários poderão pedir os seus pratos preferidos sem ter que ligar para os restaurantes, ficarão por dentro das feiras veganas que acontecem na cidade e também terão acesso a produtos exclusivos com o Selo Vegano da SVB
+ O projeto VegFood será um app que tem por finalidade atingir o nicho de mercado que está em alta. Além disso, promover uma alimentação mais saudável e um convívio mais Humano com os outros seres vivos em nosso planeta. Através desta ferramenta os restaurantes conveniados poderão receber, confirmar e despachar pedidos feitos através do app e da web. Já os usuários poderão pedir os seus pratos preferidos sem ter que ligar para os restaurantes, ficarão por dentro das feiras veganas que acontecem na cidade e também terão acesso a produtos exclusivos com o Selo Vegano da SVB
 <a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.</p>
 
 
  # 2. Concorrentes
 
-<p aling="justify"> Havia uma grande concorrência localizada em Curitiba com um app mobile conhecido como BeVegan, esse software foi criado em 2015 porém já está desativado por falta de investimento. Portanto, não há uma única concorrência focada somente em alimentos veganos. Há existência de outros app's mas não são focados na venda dos alimentos veganos como<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">³</a>:
+<p aling="justify"> Havia uma grande concorrência localizada em Curitiba com um app mobile conhecido como VegFood, esse software foi criado em 2015 porém já está desativado por falta de investimento. Portanto, não há uma única concorrência focada somente em alimentos veganos. Há existência de outros app's mas não são focados na venda dos alimentos veganos como<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">³</a>:
 
 - VegSafe
 - Receitas Veganas
