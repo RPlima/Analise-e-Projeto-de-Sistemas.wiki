@@ -67,7 +67,7 @@ Nestes workshop's ocorrerá um brainstorming  com os participantes além de um q
   - CRUD dos usuários no sistema.
   - CRUD das feiras veganas que terão na região (no momento Curitiba).
 
-    ## 6.2.Requisitos não Funcionais.
+   ## 6.2.Requisitos não Funcionais.
   - Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
   - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
   - Os produtos terão que ter o selo da SVB(Sociedade Vegetariana Brasileira) para poderem ser expostos no aplicativo.
