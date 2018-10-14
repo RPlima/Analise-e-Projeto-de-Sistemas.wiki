@@ -62,8 +62,19 @@ Nestes workshop's ocorrerá um brainstorming  com os participantes além de um q
 
 # 6.Requisitos
    ## 6.1.Requisitos Funcionais
+  - CRUD dos alimentos que iram aparecer no aplicativo e de estabelecimentos/lojas que vão expor seus produtos.
+  - Venda dos produtos feita via cartão de crédito ou débito, podendo escolher a forma de pagamento como cartão ou em dinheiro.
+  - CRUD dos usuários no sistema.
+  - CRUD das feiras veganas que terão na região (no momento Curitiba).
 
-
+    ## 6.2.Requisitos não Funcionais.
+  - Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
+  - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
+  - Os produtos terão que ter o selo da SVB(Sociedade Vegetariana Brasileira) para poderem ser expostos no aplicativo.
+  - O sistema terá o banco de dados feito em SQL.
+  - Um relatório de vendas, por estabelecimento, será feito todo final de semana.
+  - Os dados do banco de dados serão armazenados na nuvem pela Azure.
+  - 
 ## 7. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
