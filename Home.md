@@ -63,14 +63,51 @@ Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro est
 Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break. 
 
 # 6.Requisitos
-   ## 6.1.Requisitos Funcionais
-  - CRUD dos alimentos que iram aparecer no aplicativo e de estabelecimentos/lojas que vão expor seus produtos.
-  - Venda dos produtos feita via cartão de crédito ou débito, podendo escolher a forma de pagamento como cartão ou em dinheiro.
-  - CRUD dos usuários no sistema.
-  - CRUD das feiras veganas que terão na região (no momento Curitiba).
+   ## 6.1.Requisitos Funcionais.
+**ID** | **Requisitos (Consumidor)** |
+---------|------------|
+RF01|O software deverá permitir que o usuário **cadastre-se** no sistema com sincronismo com o Facebook, através da conta do Gmail ou cadastro simples(e-mail e senha definidos pelo usuário).
+RF02|O software deverá permitir que o usuário faça o **login** no sistema com sincronismo com o Facebook, através da conta do Gmail ou login simples(e-mail e senha definidos pelo usuário).
+RF03| O software deverá permitir que o usuário selecione os itens do estabelecimento/restaurantes e adicione-os no carrinho.
+RF04|O software deverá permitir que o usuário remover e adicionar itens ao carrinho de compras.
+RF05|O software deverá permitir que o usuário confirme a venda.
+RF06|O software deverá permitir que o usuário após confirmar a venda selecione o endereço de entrega.
+RF07|O software deverá permitir que o usuário após selecionar e confirmar o endereço, possa selecionar a forma de pagamento (dinheiro ou cartão).
+RF08|O software deverá permitir que o usuário possa confirmar a compra e acompanhar o andamento do pedido.
+RF09|O software deverá permitir que o usuário adicione estabelecimento/restaurantes a sua lista de favoritos.
+RF10|O software deverá permitir que o usuário reveja compras anteriores e se desejar refazer o pedido.
+RF11|O software deverá permitir que o usuário  altere dados cadastrais.
+
+**ID** | **Requisitos (Estabelecimento/Restaurantes)** |
+---------|------------|
+RF12|O software deverá permitir que o usuário dono do estabelecimento/restaurante realize um **pré-cadastro** no sistema com sincronismo com o Facebook, através da conta do Gmail ou cadastro simples(e-mail e senha definidos pelo usuário).Os campos do pré cadastro serão: Razão social, Nome Fantasia, CNPJ ou CPF, Endereço, Nome,Email, Senha, Telefone, Interesse(marketplace/delivery). 
+RF13|O software deverá permitir que o usuário com perfil de administrador(vegfood)libere o acesso do estabelecimento/restaurante para as demais funcionalidades do sistema.
+RF14|O software deverá permitir o cadastro de produtos.
+RF15|O software deverá permitir o cadastro de Horário e dias de atendimento.
+RF16|O software deverá permitir o cadastro de frete.
+RF17|O software deverá permitir o cadastro de raio de atendimento com frete gratuito.
+RF18|O software deverá permitir o estabelecimento/restaurante adicionar produtos a lista "em promoção", podendo definir a porcentagem de desconto para cada item da lista.
+RF19|O software deverá permitir cadastro de prazo de entrega.
+RF20|O software deverá permitir o cadastro de formas de pagamento aceitas pelo estabelecimento
+RF21|O software deverá permitir que o estabelecimento confirme o pedido recebido.
+RF22|O software deverá permitir que o estabelecimento sinalize o envio do pedido para a entrega.
+RF23|O software deverá permitir o cadastro de categorias e que o estabelecimento adicione itens à elas.
+
 
    ## 6.2.Requisitos não Funcionais.
-  - Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
+     ### 6.2.1 Requisitos de Usabilidade.
+         - O desing do app deverá ter um uso simplificado e ser intuitivo, possibilitando mais interação com o usuário além de proporcionar uma melhora no UX, seguindo o princípio de **visibilidade**.
+         - Os links e itens dispostos no software deverão estar agrupados por categorias facilitando a localização dos produtos desejados pelo usuário tornando mais tranquila a navegação no app.
+         - O software deverá ter um padrão de ordenação de itens, links e páginas para que haja consistências de informações.
+         - A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo.
+     
+
+
+     ### 6.2.2 Requisitos de Eficiência.
+         - 
+ 
+
+- Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
   - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
   - Os produtos terão que ter o selo da SVB(Sociedade Vegetariana Brasileira) para poderem ser expostos no aplicativo.
   - O sistema terá o banco de dados feito em SQL.
