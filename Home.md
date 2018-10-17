@@ -94,18 +94,16 @@ RF22|O software deverá permitir que o estabelecimento sinalize o envio do pedid
 RF23|O software deverá permitir o cadastro de categorias e que o estabelecimento adicione itens à elas.
 
 
-   ## 6.2.Requisitos não Funcionais.
-     ### 6.2.1 Requisitos de Usabilidade.
-         - O desing do app deverá ter um uso simplificado e ser intuitivo, possibilitando mais interação com o usuário além de proporcionar uma melhora no UX, seguindo o princípio de **visibilidade**.
+# 6.2.Requisitos não Funcionais.
+## 6.2.1 Requisitos de Usabilidade.
+<p align="justify"> - O desing do app deverá ter um uso simplificado e ser intuitivo, possibilitando mais interação com o usuário além de proporcionar uma melhora no UX, seguindo o princípio de **visibilidade**.
          - Os links e itens dispostos no software deverão estar agrupados por categorias facilitando a localização dos produtos desejados pelo usuário tornando mais tranquila a navegação no app.
          - O software deverá ter um padrão de ordenação de itens, links e páginas para que haja consistências de informações.
-         - A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo.
-     
+         - A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo.    
 
-
-     ### 6.2.2 Requisitos de Eficiência.
-         - 
- 
+### 6.2.2 Requisitos de Eficiência.
+         
+</p> 
 
 - Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
   - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
