@@ -114,21 +114,16 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 - o feedback para o usuário será de forma que de para ele entender quais são suas ações e o efeito delas, exemplo: na tela de cadastro de usuário, haverá campos obrigatórios ao qual devem ser preenchidos e validados pelo sistema, retornando para o usuário mensagem de sucesso, erro ou alerta de ausência dos preenchimento de campos. Desse modo, todos os campos que receberão entrada de dados retornarão pelo menos um desses alertas.
 - As restrições estarão presentes no app para impedir que o usuário faça ações indevidas que possam causar erros, apagar dados ou utilizar de funcionalidades das quais ele não possuiu permissão.      
 
-### 6.2.2 Requisitos de Eficiência.
+## 6.2.2 Requisitos de Eficiência.
    <p align="justify">
       O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
    </p> 
-### 6.2.3 Requisitos de Portabilidade.
- <p align="justify">
-   
- </p>
 
-- Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
-  - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
-  - Os produtos terão que ter o selo da SVB(Sociedade Vegetariana Brasileira) para poderem ser expostos no aplicativo.
-  - O sistema terá o banco de dados feito em SQL.
-  - Um relatório de vendas, por estabelecimento, será feito todo final de semana.
-  - Os dados do banco de dados serão armazenados na nuvem pela Azure.
+## 6.2.3 Requisitos de Portabilidade.
+   <p align="justify">
+      O software será feito em android mas terá portabilidade para IOS e Web, portanto o app poderá ser usando tanto em mobile quanto em um computador, que tenham acessa a internet.
+   </p>
+
  
 ## 7. Referência Bibliográfica
 
@@ -142,3 +137,12 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 * Link destinado aos clientes googleForms https://docs.google.com/forms/d/1g5Rco71vK8Xa-V9TRsysSOnZvVHOlJJCrTSRdMuET8A/edit
 
 * Link destinado aos investidores\estabelecimentos o googleForms https://goo.gl/forms/q3ZW7Osrin8ApU7L2
+
+
+
+- Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
+  - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
+  - Os produtos terão que ter o selo da SVB(Sociedade Vegetariana Brasileira) para poderem ser expostos no aplicativo.
+  - O sistema terá o banco de dados feito em SQL.
+  - Um relatório de vendas, por estabelecimento, será feito todo final de semana.
+  - Os dados do banco de dados serão armazenados na nuvem pela Azure.
