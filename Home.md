@@ -107,13 +107,12 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 
 # 6.2.Requisitos não Funcionais.
 ## 6.2.1 Requisitos de Usabilidade.
-<p align="justify"> - O desing do app deverá ter um uso simplificado e ser intuitivo, possibilitando mais interação com o usuário além de proporcionar uma melhora no UX, seguindo o princípio de **visibilidade**.
-         - Os links e itens dispostos no software deverão estar agrupados por categorias facilitando a localização dos produtos desejados pelo usuário tornando mais tranquila a navegação no app, seguindo o princípio de **Familiaridade**.
-         - O software deverá ter um padrão de ordenação de itens, links e páginas para que haja consistências de informações, seguindo o princípio de **Consistência**.
-         - A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo, seguindo o princípio de **Affordance**.
-         - o feedback para o usuário será de forma que de para ele entender quais são suas ações e o efeito delas, exemplo: na tela de cadastro de usuário, haverá campos obrigatórios ao qual devem ser preenchidos e validados pelo sistema, retornando para o usuário mensagem de sucesso, erro ou alerta de ausência dos preenchimento de campos. Desse modo, todos os campos que receberão entrada de dados retornarão pelo menos um desses alertas.
-         - As restrições estarão presentes no app para impedir que o usuário faça ações indevidas que possam causar erros, apagar dados ou utilizar de funcionalidades das quais ele não possuiu permissão.
-</p>
+- O desing do app deverá ter um uso simplificado e ser intuitivo, possibilitando mais interação com o usuário além de proporcionar uma melhora no UX, seguindo o princípio de **visibilidade**.
+- Os links e itens dispostos no software deverão estar agrupados por categorias facilitando a localização dos produtos desejados pelo usuário tornando mais tranquila a navegação no app, seguindo o princípio de **Familiaridade**.
+- O software deverá ter um padrão de ordenação de itens, links e páginas para que haja consistências de informações, seguindo o princípio de **Consistência**.
+- A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo, seguindo o princípio de **Affordance**.
+- o feedback para o usuário será de forma que de para ele entender quais são suas ações e o efeito delas, exemplo: na tela de cadastro de usuário, haverá campos obrigatórios ao qual devem ser preenchidos e validados pelo sistema, retornando para o usuário mensagem de sucesso, erro ou alerta de ausência dos preenchimento de campos. Desse modo, todos os campos que receberão entrada de dados retornarão pelo menos um desses alertas.
+- As restrições estarão presentes no app para impedir que o usuário faça ações indevidas que possam causar erros, apagar dados ou utilizar de funcionalidades das quais ele não possuiu permissão.      
 
 ### 6.2.2 Requisitos de Eficiência.
    <p align="justify">
