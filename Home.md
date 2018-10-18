@@ -77,33 +77,52 @@ RF08|O software deverá permitir que o usuário possa confirmar a compra e acomp
 RF09|O software deverá permitir que o usuário adicione estabelecimento/restaurantes a sua lista de favoritos.
 RF10|O software deverá permitir que o usuário reveja compras anteriores e se desejar refazer o pedido.
 RF11|O software deverá permitir que o usuário  altere dados cadastrais.
+RF12|O software deverá permitir que o usuário visualize os dados do pedido (forma de pagamento, tempo de preparo definido, itens do pedido, valor do pedido).
+RF13|O software deverá permitir que o usuário avalie o estabelecimento/restaurante/produto, por números que vão de 0 a 5( será representado por estrelas) e por comentários.
 
 **ID** | **Requisitos (Estabelecimento/Restaurantes)** |
 ---------|------------|
-RF12|O software deverá permitir que o usuário dono do estabelecimento/restaurante realize um **pré-cadastro** no sistema com sincronismo com o Facebook, através da conta do Gmail ou cadastro simples(e-mail e senha definidos pelo usuário).Os campos do pré cadastro serão: Razão social, Nome Fantasia, CNPJ ou CPF, Endereço, Nome,Email, Senha, Telefone, Interesse(marketplace/delivery). 
-RF13|O software deverá permitir que o usuário com perfil de administrador(vegfood)libere o acesso do estabelecimento/restaurante para as demais funcionalidades do sistema.
-RF14|O software deverá permitir o cadastro de produtos.
-RF15|O software deverá permitir o cadastro de Horário e dias de atendimento.
-RF16|O software deverá permitir o cadastro de frete.
-RF17|O software deverá permitir o cadastro de raio de atendimento com frete gratuito.
-RF18|O software deverá permitir o estabelecimento/restaurante adicionar produtos a lista "em promoção", podendo definir a porcentagem de desconto para cada item da lista.
-RF19|O software deverá permitir cadastro de prazo de entrega.
-RF20|O software deverá permitir o cadastro de formas de pagamento aceitas pelo estabelecimento
-RF21|O software deverá permitir que o estabelecimento confirme o pedido recebido.
-RF22|O software deverá permitir que o estabelecimento sinalize o envio do pedido para a entrega.
-RF23|O software deverá permitir o cadastro de categorias e que o estabelecimento adicione itens à elas.
+RF14|O software deverá permitir que o usuário dono do estabelecimento/restaurante realize um **pré-cadastro** no sistema com sincronismo com o Facebook, através da conta do Gmail ou cadastro simples(e-mail e senha definidos pelo usuário).Os campos do pré cadastro serão: Razão social, Nome Fantasia, CNPJ ou CPF, Endereço, Nome,Email, Senha, Telefone, Interesse(marketplace/delivery). 
+RF15|O software deverá permitir que o usuário com perfil de administrador(vegfood)libere o acesso do estabelecimento/restaurante para as demais funcionalidades do sistema.
+RF16|O software deverá permitir o cadastro de produtos.
+RF17|O software deverá permitir o cadastro de Horário e dias de atendimento.
+RF18|O software deverá permitir o cadastro de frete.
+RF19|O software deverá permitir o cadastro de raio de atendimento com frete gratuito.
+RF20|O software deverá permitir o estabelecimento/restaurante adicionar produtos a lista "em promoção", podendo definir a porcentagem de desconto para cada item da lista.
+RF21|O software deverá permitir cadastro de prazo de entrega.
+RF22|O software deverá permitir o cadastro de formas de pagamento aceitas pelo estabelecimento
+RF23|O software deverá permitir que o estabelecimento confirme o pedido recebido.
+RF24|O software deverá permitir que o estabelecimento sinalize o status do pedido (Recebido, Em preparo, Despachado).
+RF25|O software deverá permitir o cadastro de categorias e que o estabelecimento adicione itens à elas.
+RF26|O software deverá listar os pedidos e seus respectivos status.
+RF27|O software deverá permitir que o estabelecimento busque por status de pedido.
+RF28|O software terá 2 painéis administrativos, um para funcionários e outro para  os administrador da empresa.
+RF29|O painel administrativo voltado para funcionários, deverá ter somente funcionalidades para o gerenciamento de pedidos.
+RF30|O painel administrativo voltado para os administradores da empresa deverá ter somente como funcionalidades para o gerenciamento dos restaurantes/lojas(cardápio, faturas, avaliações, horário de funcionamento, tempo de entrega, formas de pagamento, avaliações).
+RF31|O software deverá permitir que o painel dos funcionários possam visualizar os dados do pedido (forma de pagamento, tempo de preparo definido, itens do pedido, valor do pedido).
+RF32|O software deverá mostrar o relatório de vendas para o estabelecimento, com infográficos mostrando o total do faturamento por período.
+RF33|O software deverá mostrar as avaliações gerais de seus serviços, contendo os comentários, se houver, e a avaliação por estrela.
+RF34|O software deverá fazer uma média de avaliação geral e deixando visível no painel administrativo para o estabelecimento.
 
 
 # 6.2.Requisitos não Funcionais.
 ## 6.2.1 Requisitos de Usabilidade.
 <p align="justify"> - O desing do app deverá ter um uso simplificado e ser intuitivo, possibilitando mais interação com o usuário além de proporcionar uma melhora no UX, seguindo o princípio de **visibilidade**.
-         - Os links e itens dispostos no software deverão estar agrupados por categorias facilitando a localização dos produtos desejados pelo usuário tornando mais tranquila a navegação no app.
-         - O software deverá ter um padrão de ordenação de itens, links e páginas para que haja consistências de informações.
-         - A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo.    
+         - Os links e itens dispostos no software deverão estar agrupados por categorias facilitando a localização dos produtos desejados pelo usuário tornando mais tranquila a navegação no app, seguindo o princípio de **Familiaridade**.
+         - O software deverá ter um padrão de ordenação de itens, links e páginas para que haja consistências de informações, seguindo o princípio de **Consistência**.
+         - A linguagem e símbolos no software serão utilizadas para ter uma maior aproximação do usuário ao aplicativo e tornar o sistema mais intuitivo, seguindo o princípio de **Affordance**.
+         - o feedback para o usuário será de forma que de para ele entender quais são suas ações e o efeito delas, exemplo: na tela de cadastro de usuário, haverá campos obrigatórios ao qual devem ser preenchidos e validados pelo sistema, retornando para o usuário mensagem de sucesso, erro ou alerta de ausência dos preenchimento de campos. Desse modo, todos os campos que receberão entrada de dados retornarão pelo menos um desses alertas.
+         - As restrições estarão presentes no app para impedir que o usuário faça ações indevidas que possam causar erros, apagar dados ou utilizar de funcionalidades das quais ele não possuiu permissão.
+</p>
 
 ### 6.2.2 Requisitos de Eficiência.
-         
-</p> 
+   <p align="justify">
+      O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
+   </p> 
+### 6.2.3 Requisitos de Portabilidade.
+ <p align="justify">
+   
+ </p>
 
 - Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
   - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
