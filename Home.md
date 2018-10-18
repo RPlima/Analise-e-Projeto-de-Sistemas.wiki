@@ -136,7 +136,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 
 ## 6.2.6 Requisitos de Interoperabilidade.
    <p align="justify">
-       O software terá seu banco de dados feito em SQL server e seus dados serão hosteados pelo Azure. Além disso, teremos a integração dos softwares de bancos para ser possível ser efetuado o pagamento dos produtos em cartão de crédito. Também haverá integração dos produtos das lojas com o nosso sitema, se assim elas desejarem.
+       O software terá seu banco de dados feito em SQL server e seus dados serão armazenados na nuvem pelo Azure. Além disso, teremos a integração dos softwares de bancos para ser possível ser efetuado o pagamento dos produtos em cartão de crédito. Também haverá integração dos produtos das lojas com o nosso sitema, se assim elas desejarem.
    </p>
 
 ## 6.2.7 Requisitos de Éticos.
