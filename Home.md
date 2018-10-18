@@ -147,7 +147,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 
 ## 6.2.8 Requisitos legais.
    <p align="justify">
-   Os produtos que serão expostos no aplicativo, terão de ser veganos e aqueles que possuírem o selo vegado da SVB( Sociedade Vegana Brasileira) vão ter destaque em nosso aplicativo.
+   Os produtos que serão expostos no aplicativo, terão de ser veganos e aqueles que possuírem o selo vegado da SVB(Sociedade Vegana Brasileira) vão ter destaque em nosso aplicativo.
    Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo.
    </p>
 
