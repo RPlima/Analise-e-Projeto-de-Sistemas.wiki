@@ -21,19 +21,19 @@
    6.1. [Requisitos Funcionais](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#61requisitos-funcionais)   
    6.2. [Requisitos não Funcionais](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#62requisitos-n%C3%A3o-funcionais)
    6.2.1 [Requisitos de Usabilidade](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#621-requisitos-de-usabilidade)
-7. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica)
+7. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica)
 
  # 1. Justificativa
 
 <p aling="justify">
   O número de veganos cresceu consideravelmente nos últimos anos, porém existem grandes dificuldades em encontrar opções de alimentações, mesmo quando os locais especializados existem nem chegam ao conhecimento de todos.
  O projeto VegFood será um app que tem por finalidade atingir o nicho de mercado que está em alta. Além disso, promover uma alimentação mais saudável e um convívio mais Humano com os outros seres vivos em nosso planeta. Através desta ferramenta os restaurantes conveniados poderão receber, confirmar e despachar pedidos feitos através do app e da web. Já os usuários poderão pedir os seus pratos preferidos sem ter que ligar para os restaurantes, ficarão por dentro das feiras veganas que acontecem na cidade e também terão acesso a produtos exclusivos com o Selo Vegano da SVB
-<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.</p>
+<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.</p>
 
 
  # 2. Concorrentes
 
-<p aling="justify"> Havia uma grande concorrência localizada em Curitiba com um app mobile conhecido como VegFood, esse software foi criado em 2015 porém já está desativado por falta de investimento. Portanto, não há uma única concorrência focada somente em alimentos veganos. Há existência de outros app's mas não são focados na venda dos alimentos veganos como<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">³</a>:
+<p aling="justify"> Havia uma grande concorrência localizada em Curitiba com um app mobile conhecido como VegFood, esse software foi criado em 2015 porém já está desativado por falta de investimento. Portanto, não há uma única concorrência focada somente em alimentos veganos. Há existência de outros app's mas não são focados na venda dos alimentos veganos como<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">³</a>:
 
 - VegSafe
 - Receitas Veganas
@@ -49,7 +49,7 @@
 
 <p align="justify">No Brasil, 14% da população se declara vegetariana, segundo pesquisa do IBOPE Inteligência conduzida em abril de 2018.
 
-Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro este percentual sobe para 16%. A estatística representa um crescimento de 75% em relação a 2012, quando a mesma pesquisa indicou que a proporção da população brasileira nas regiões metropolitanas que se declarava vegetariana era de 8% . Hoje, isto representa quase 30 milhões de brasileiros que se declaram adeptos a esta opção alimentar – um número maior do que as populações de toda a Austrália e Nova Zelândia juntas<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">²</a>.</p>
+Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro este percentual sobe para 16%. A estatística representa um crescimento de 75% em relação a 2012, quando a mesma pesquisa indicou que a proporção da população brasileira nas regiões metropolitanas que se declarava vegetariana era de 8% . Hoje, isto representa quase 30 milhões de brasileiros que se declaram adeptos a esta opção alimentar – um número maior do que as populações de toda a Austrália e Nova Zelândia juntas<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">²</a>.</p>
 
 # 4. Stakeholders
 
@@ -148,7 +148,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 ## 6.2.8 Requisitos legais.
    <p align="justify">
    Os produtos que serão expostos no aplicativo, terão de ser veganos e aqueles que possuírem o selo vegado da SVB(Sociedade Vegana Brasileira) vão ter destaque em nosso aplicativo.
-   Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#6-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.
+   Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.
    </p>
 
 ## 7. Referência Bibliográfica
