@@ -166,6 +166,11 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 
 
 
+
+
+
+
+
 - Será desenvolvido um app para celular com a linguagem Java, ASP.NET para versão web, futuramente irá ter uma versão para IOS.
   - O app terá integração com os bancos afim de promover o pagamento dos produtos via Cartões.
   - Os produtos terão que ter o selo da SVB(Sociedade Vegetariana Brasileira) para poderem ser expostos no aplicativo.
