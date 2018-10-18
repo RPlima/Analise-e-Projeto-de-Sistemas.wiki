@@ -124,7 +124,26 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
       O software será feito em android mas terá portabilidade para IOS e Web, portanto o app poderá ser usando tanto em mobile quanto em um computador, que tenham acessa a internet.
    </p>
 
- 
+## 6.2.4 Requisitos de Implementação.
+ <p align="justify">
+      A linguagem que será implementada em mobile é Java, porém em web para a portabilidade será em ASP .NET.
+ </p>
+
+## 6.2.5 Requisitos de Padrões.
+ <p align="justify">
+      O paradigma de programação utilizado será o Orientado a Objetos e a arquitetura utilizada será o MVC.
+ </p>
+
+## 6.2.6 Requisitos de Interoperabilidade.
+   <p align="justify">
+       O software terá seu banco de dados feito em SQL server e seus dados serão hosteados pelo Azure. Além disso, teremos a integração dos softwares de bancos para ser possível ser efetuado o pagamento dos produtos em cartão de crédito. Também haverá integração dos produtos das lojas com o nosso sitema, se assim elas desejarem.
+   </p>
+
+## 6.2.7 Requisitos de Éticos.
+   <p align="justify">
+     Tanto os dados dos usuários, consumidores e estabelecimentos, não estarão disponíveis para o publico em geral. Desse modo, dados como endereço do cliente, nome, telefone só serão liberados para o estabelecimento em que o cliente fez o pedido.
+   </p>
+
 ## 7. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
