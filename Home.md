@@ -139,7 +139,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
        O software terá seu banco de dados feito em SQL server e seus dados serão armazenados na nuvem pelo Azure. Além disso, teremos a integração dos softwares de bancos para ser possível ser efetuado o pagamento dos produtos em cartão de crédito. Também haverá integração dos produtos das lojas com o nosso sitema, se assim elas desejarem.
    </p>
 
-## 6.2.7 Requisitos de Éticos.
+## 6.2.7 Requisitos Éticos.
    <p align="justify">
      Tanto os dados dos usuários, consumidores e estabelecimentos, não estarão disponíveis para o publico em geral. Desse modo, dados como endereço do cliente, nome, telefone só serão liberados para o estabelecimento em que o cliente fez o pedido.
    </p>
