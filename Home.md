@@ -144,6 +144,12 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
      Tanto os dados dos usuários, consumidores e estabelecimentos, não estarão disponíveis para o publico em geral. Desse modo, dados como endereço do cliente, nome, telefone só serão liberados para o estabelecimento em que o cliente fez o pedido.
    </p>
 
+## 6.2.8 Requisitos legais.
+   <p align="justify">
+   Os produtos que serão expostos no aplicativo, terão de ser veganos e aqueles que possuírem o selo vegado da SVB( Sociedade Vegana Brasileira) vão ter destaque em nosso aplicativo.
+   Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo.
+   </p>
+
 ## 7. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
