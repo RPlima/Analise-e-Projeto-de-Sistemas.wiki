@@ -117,32 +117,32 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 
 ## 6.2.2 Requisitos de Eficiência.
    <p align="justify">
-      O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
+      O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos e navegar entre as telas, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
    </p> 
 
 ## 6.2.3 Requisitos de Portabilidade.
    <p align="justify">
-      O software será feito em android mas terá portabilidade para IOS e Web, portanto o app poderá ser usando tanto em mobile quanto em um computador, que tenham acessa a internet.
+      O software será feito em android mas terá portabilidade para IOS e Web, portanto o app poderá ser usando tanto em mobile quanto em um computador, que tenham acesso a internet.
    </p>
 
 ## 6.2.4 Requisitos de Implementação.
  <p align="justify">
-      A linguagem que será implementada em mobile é Java, porém em web para a portabilidade será em ASP .NET.
+      A linguagem que será implementada em mobile é Java, porém em Web para a portabilidade será em ASP.NET.
  </p>
 
 ## 6.2.5 Requisitos de Padrões.
  <p align="justify">
-      O paradigma de programação utilizado será o Orientado a Objetos e a arquitetura utilizada será o MVC.
+      O paradigma de programação utilizado será o Orientado a Objetos e a arquitetura utilizada será o MVC (Model View Controller).
  </p>
 
 ## 6.2.6 Requisitos de Interoperabilidade.
    <p align="justify">
-       O software terá seu banco de dados feito em SQL server e seus dados serão armazenados na nuvem pelo Azure. Além disso, teremos a integração dos softwares de bancos para ser possível ser efetuado o pagamento dos produtos em cartão de crédito. Também haverá integração dos produtos das lojas com o nosso sitema, se assim elas desejarem.
+       O software terá seu banco de dados feito em SQL Server e seus dados serão armazenados na nuvem pelo Azure. Além disso, teremos a integração dos softwares de bancos para ser possível ser efetuado o pagamento dos produtos em cartão de crédito. Também haverá integração dos produtos das lojas com o nosso sistema, se assim elas desejarem.
    </p>
 
 ## 6.2.7 Requisitos Éticos.
    <p align="justify">
-     Tanto os dados dos usuários, consumidores e estabelecimentos, não estarão disponíveis para o publico em geral. Desse modo, dados como endereço do cliente, nome, telefone só serão liberados para o estabelecimento em que o cliente fez o pedido.
+     Tanto os dados dos usuários, consumidores e estabelecimentos, não estarão disponíveis para o público em geral. Desse modo, dados como endereço, nome e telefone do cliente só serão liberados para o estabelecimento em que a pessoa fez o pedido.
    </p>
 
 ## 6.2.8 Requisitos legais.
