@@ -120,9 +120,14 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
       O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos e navegar entre as telas, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
    </p> 
 
-## 6.2.3 Requisitos de Portabilidade.
+## 6.2.2 Requisitos de Eficiência.
    <p align="justify">
-      O software será feito em android mas terá portabilidade para IOS e Web, portanto o app poderá ser usando tanto em mobile quanto em um computador, que tenham acesso a internet.
+      O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos e navegar entre as telas, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
+   </p> 
+
+## 6.2.3 Requisitos de Confiabilidade ****VER SE PRECISA.
+   <p align="justify">
+      A alta disponibilidade é um fator importante principalmente quando se utiliza computação em nuvem, dessa maneira, o sistema terá uma alta disponibilidade para estabelecimentos e clientes acessarem e capacidade de backup e restauração do banco de dados em possíveis falhas.
    </p>
 
 ## 6.2.4 Requisitos de Implementação.
@@ -148,7 +153,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
 ## 6.2.8 Requisitos legais.
    <p align="justify">
    Os produtos que serão expostos no aplicativo, terão de ser veganos e aqueles que possuírem o selo vegado da SVB(Sociedade Vegana Brasileira) vão ter destaque em nosso aplicativo.
-   Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.
+   Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo.<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.
    </p>
 
 ## 7. Referência Bibliográfica
