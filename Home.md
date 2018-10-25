@@ -58,7 +58,7 @@ Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro est
 * Comércio/Artesãos
  
 
-# 5. Técnicas para Levantamento de Requisitos
+# 5. Técnicas para Levantamento de Requisitos (arrumar - Estefani ou Raphael)
 
 2 Workshop's - Um voltado para os usuários e outro para os estabelecimentos(empresários).
 Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break. 
@@ -125,7 +125,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
       O software terá que possuir um tempo de resposta que seja rápida e que traga os dados corretos para o usuário. Portanto, os usuários quando forem visualizar a lista de produtos e navegar entre as telas, o tempo de resposta terá que ser rápida e concisa para mostrar os dados corretamente.
    </p> 
 
-## 6.2.3 Requisitos de Confiabilidade ****VER SE PRECISA.
+## 6.2.3 Requisitos de Confiabilidade.(Arrumar - Raphael)
    <p align="justify">
       A alta disponibilidade é um fator importante principalmente quando se utiliza computação em nuvem, dessa maneira, o sistema terá uma alta disponibilidade para estabelecimentos e clientes acessarem e capacidade de backup e restauração do banco de dados em possíveis falhas.
    </p>
