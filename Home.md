@@ -156,7 +156,7 @@ RF34|O software deverá fazer uma média de avaliação geral e deixando visíve
    Estabelecimentos que não tiverem o alvará da vigilância sanitária não vão poder vender seus produtos no aplicativo.<a href="https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>.
    </p>
 
-## 7. Referência Bibliográfica
+# 7. Referência Bibliográfica
 
 * **¹** SVB. **Sociedade Vegetariana Brasileira**. Disponível em <[https://www.svb.org.br/index.php](https://www.svb.org.br/index.php)> Acesso em 02/09/2018
 
