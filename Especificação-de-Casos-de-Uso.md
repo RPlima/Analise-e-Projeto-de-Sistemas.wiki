@@ -56,3 +56,8 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **Pós-Condições:** Não se aplica.
 
+## **Tabela 03 - Fluxos UC01**
+
+![uc01png](https://user-images.githubusercontent.com/32462258/47611874-2e5d3f00-da4d-11e8-8d89-efd4c20e277d.png)
+
+
