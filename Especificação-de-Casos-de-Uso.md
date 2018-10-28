@@ -58,6 +58,6 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 ## **Tabela 03 - Fluxos UC01**
 
-![uc01png](https://user-images.githubusercontent.com/32462258/47611874-2e5d3f00-da4d-11e8-8d89-efd4c20e277d.png)
+![uc01](https://user-images.githubusercontent.com/32462258/47612244-41740d00-da55-11e8-9e0a-d692e0b22ec1.png)
 
 
