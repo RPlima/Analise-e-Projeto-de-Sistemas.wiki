@@ -71,7 +71,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
-*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo o aplicação cancela informações e encerra o caso de uso"|
+*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo a aplicação cancela informações e encerra o caso de uso"|
 **1.1**	|O ator seleciona a opção logar|
 1.1.1	|O ator é autenticado e seleciona a opção editar.|
 1.1.2	|O ator edita as informações.|
