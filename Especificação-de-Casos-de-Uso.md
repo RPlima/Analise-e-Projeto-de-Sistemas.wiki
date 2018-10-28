@@ -58,6 +58,35 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 ## **Tabela 03 - Fluxos UC01**
 
-![uc01](https://user-images.githubusercontent.com/32462258/47612244-41740d00-da55-11e8-9e0a-d692e0b22ec1.png)
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator seleciona a opção de cadastrar.|
+2|A aplicação mostra o formulário de cadastro de usuário.
+3|O ator preenche os campos de cadastro.
+4|O usuário aperta no botão "confirmar" para enviar seus dados.
+5|O sistema verifica os dados digitados.
+6|O sistema guarda os dados do usuário.
+7|O ator é redirecionado para página inicial e o sistema retorna mensagem de sucesso de cadastro.
+8|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário seleciona cancelar. O Sistema cancela informações e encerra o caso de uso"|
+1.1	|O ator seleciona a opção logar|
+1.1.1	|O ator é autenticado e seleciona a opção editar.|
+1.1.2	|O ator edita as informações.|
+1.1.3	|O usuário aperta no botão "confirmar" para enviar os dados editados.|
+1.1.4	|O sistema verifica os dados digitados.|
+1.1.5	|A aplicação salva as alterações de edição.|
+1.1.6	|O sistema mostra uma mensagem de confirmação de edição.|
+1.1.7	|O caso de uso é encerrado.|
+1.2	|O ator seleciona a opção logar.|
+1.2.1	|O ator é autenticado e seleciona a opção excluir perfil.|
+1.2.2	|O aplicação mostra o formulário de motivo de exclusão.|
+1.2.3	|O sistema verifica se o campo foi preenchido.|
+1.2.4	|O sistema guarda os dados referente ao motivo de exclusão.|
+1.2.5	|O cadastro é excluído.|
+1.2.6	|O caso de uso é encerrado.|
+
 
 
