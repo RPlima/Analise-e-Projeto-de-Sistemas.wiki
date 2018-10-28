@@ -102,3 +102,30 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 * Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
+
+## UC04 - Buscar loja
+**Descrição:** O propósito é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os lojas que estão dispostas em nosso software.
+
+**Regras de negócio**
+* O campo de busca deverá ter no máximo 50 caracteres.
+* Tanto a versão web com na mobile irão ser dispostos filtros para busca. Possibilitando o ator buscar lojas por relevância, tipo de entrega, categoria, em destaque e por avaliações dos outros clientes.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
+
+**Pós-Condições:** Não se aplica
+
+## **Tabela 04 - Fluxos UC04**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator clica no botão de busca.|
+2|O ator preenche os campos de entrada e seleciona os filtros desejados.|
+3|O ator clica no botão confirma.| 
+4|O ator o sistema retorna a lista de resultados.|
+5|O caso de uso é encerrado.| 
