@@ -38,7 +38,7 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 # Especificação de caso de Uso
 O Caso de uso é uma técnica de especificação que ilustra uma seqüência de ações que o sistema deve realizar para produzir uma resposta para um ator. A seguir faremos a especificação dos casos de uso citados na tabela 01.
 ## UC01 - Manter Cliente
-**Descrição:** O objetivo é permitir que o cliente ao utilizar o sistema na versão web ou mobile possa realizar cadastro, editar seus dados e excluir seu perfil.
+**Descrição:** O objetivo é permitir que o cliente ao utilizar o sistema na versão web ou mobile possa realizar seu cadastro, editar seus dados e excluir seu perfil.
 
 **Regras de negócio**
 * O campo nome tem o preenchimento obrigatório e deve ter no mínimo 2 caracteres e no máximo 50 caracteres
