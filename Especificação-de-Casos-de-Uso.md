@@ -88,5 +88,17 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.2.5	|O cadastro é excluído.|
 1.2.6	|O caso de uso é encerrado.|
 
+## UC03 - Buscar Produto
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema na versão web ou *mobile possa buscar os produtos que estão dispostos no nosso aplicativo.
 
+**Regras de negócio**
+* O campo de busca deverá ter no máximo 50 caracteres.
+* O app irá dispor de botões para busca por relevância, categoria, em destaque e por avaliações dos outros clientes.
 
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
