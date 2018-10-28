@@ -10,18 +10,49 @@
 
 ![uc01-cliente](https://user-images.githubusercontent.com/32462258/47610791-61df9f80-da34-11e8-9d85-1f4647dc66db.jpg)
 
-**Identificador** | **Caso de Uso** | 
----------|------------|
-UC01 | Manter Cliente | 
-UC02 | Autenticar Cliente | 
-UC03 | Buscar Produto | 
-UC04 | Buscar Loja | 
-UC05 | Efetuar Compra | 
-UC06 | Realizar Pagamento | 
-UC07 | Usar cupom |  
-UC08 | Ver Histórico Pedido | 
-UC09 | Manter Favorito | 
-UC10 | Manter indicação de loja |
-UC11 | Manter avaliação | 
-UC12 | Manter aviso | 
- 
+**Tabela 01 - Identificação e Priorização dos Casos de Uso**
+
+
+**Identificador** | **Caso de Uso** |  **Prioridade** | 
+---------|------------|------------|
+UC01 | Manter Cliente | Essencial |
+UC02 | Autenticar Cliente | Essencial | 
+UC03 | Buscar Produto | Essencial | 
+UC04 | Buscar Loja | Essencial | 
+UC05 | Efetuar Compra | Essencial | 
+UC06 | Realizar Pagamento |  Essencial |
+UC07 | Usar cupom | Importante |
+UC08 | Ver Histórico Pedido | Importante | 
+UC09 | Manter Favorito |  Desejável |  
+UC10 | Manter indicação de loja | Desejável |
+UC11 | Manter avaliação |  Desejável | 
+UC12 | Manter aviso | Desejável | 
+
+**Tabela 02 - Prioridades e suas definições**
+
+**Priorização** | **Descrição**
+---------|------------| 
+Essencial | Sem o qual o sistema não entra em funcionamento.  | 
+Importante | Sem o qual o sistema entra em funcionamento, mas de forma não satisfatória.  | 
+Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem ele.   | 
+# Especificação de caso de Uso
+O Caso de uso é uma técnica de especificação que ilustra uma seqüência de ações que o sistema deve realizar para produzir uma resposta para um ator. A seguir faremos a especificação dos casos de uso citados na tabela 01.
+## UC01 - Manter Cliente
+**Descrição:** O objetivo é permitir que o cliente ao utilizar o sistema na versão web ou mobile possa realizar cadastro, editar seus dados e excluir seu perfil.
+
+**Regras de negócio**
+* O campo nome tem o preenchimento obrigatório e deve ter no mínimo 2 caracteres e no máximo 50 caracteres
+* O campo e-mail tem o preenchimento obrigatório e deve ter formato válido como no exemplo: email@exemplo.com.
+* O campo senha tem o preenchimento obrigatório e deve ter no mínimo 6 caracteres e no máximo 10, aceitando caracteres especiais, letras e números.
+* O campo confirmação de senha tem o preenchimento obrigatório e seu preenchimento deve ser idêntico ao do campo senha.
+* O campo telefone tem o preenchimento obrigatório 
+* O campo endereço tem o preenchimento obrigatório e deve ter no  máximo 90 caracteres.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+
+**Pós-Condições:** Não se aplica.
+
