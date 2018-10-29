@@ -3,6 +3,7 @@
 ---------|------------|---------------|---------------
 25/10/2018 | 1.0      | Elaboração dos diagramas de Caso de Uso |  Bianca Forbeci, Estefani Fujimoto, Raphael Lima. 
 27/10/2018 | 1.1      | Elaboração da especificação de Caso de Uso - Manter Cliente|Estefani Fujimoto.
+28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Buscar Produto|Estefani Fujimoto.
 
 <p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Cliente" e seus respectivos casos de uso.</p>
 
@@ -103,22 +104,43 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 * Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
 
-## UC04 - Buscar loja
-**Descrição:** O propósito é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os lojas que estão dispostas em nosso software.
+**Pós-Condições:** Não se aplica.
 
-**Regras de negócio**
-* O campo de busca deverá ter no máximo 50 caracteres.
-* Tanto a versão web com na mobile irão ser dispostos filtros para busca. Possibilitando o ator buscar lojas por relevância, tipo de entrega, categoria, em destaque e por avaliações dos outros clientes.
+## **Tabela 03 - Fluxos UC03**
 
-**Ator:** Cliente
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O usuário seleciona a opção de buscar.|
+2|A aplicação mostra as opções de busca e o campo de digitação para a busca por caracteres
+3|O usuário preenche o campo de busca.
+4|O usuário aperta o botão "Buscar".
+5|O sistema pesquisa pelos dados digitados no campo.
+6|O sistema mostra os itens que correspondem a busca.
+7|O caso de uso é encerrado.
 
-**Pré-Condições:** 
-
-* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
-* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
-* Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
-
-**Pós-Condições:** Não se aplica
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**2.1**|O ator seleciona uma ou mais das opções de busca.|
+2.1.1|O ator selecionou a opção de busca por relevância.
+2.1.2|O ator digita os dados ,que deseja pesquisar, no campo de busca.
+2.1.3|o sistema busca pelos dados que foram digitados no campo de busca mais por relevância.
+2.1.4|O caso de uso é encerrado.
+**2.2**|O ator seleciona uma ou mais das opções de busca.|
+2.2.1|O ator selecionou a busca por categoria.
+2.2.2|O sistema mostra as categoria que podem ser buscadas.
+2.2.3|O ator seleciona uma das categorias.
+2.2.4|O sistema mostra os itens que correspondem a categoria selecionada.
+2.2.5|O caso de uso é encerrado.
+**2.3**|O ator seleciona uma ou mais das opções de busca.|
+2.3.1|O ator selecionou a opção pesquisar por itens em destaque.
+2.3.2|O sistema mostra os itens de em destaque.
+2.3.3|O caso de uso é encerrado.
+**2.4**|O ator seleciona uma ou mais das opções de busca.|
+2.4.1|O ator seleciona a busca dos itens que possuem melhor avaliação pelos clientes.
+2.4.2|O sistema permite que o ator decida qual grau vai escolher. Esse grau vai de 1 a 5 estrelas.
+2.4.3|O ator seleciona um dos graus de avaliação de itens.
+2.4.4|O sistema mostra os itens que possuem o grau que o ator selecionou.
+2.4.5|O caso de uso é encerrado.
 
 ## **Tabela 04 - Fluxos UC04**
 
