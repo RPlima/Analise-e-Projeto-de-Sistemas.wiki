@@ -123,12 +123,12 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 ---------|------------|
 **1.1**|PERGUNTAR PARA A PROFESSORA.|
 
-## UC03 - Buscar Produto
-**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos que estão dispostos no nosso aplicativo.
+## UC03 - Buscar Produto/Loja
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos e lojas que estão dispostos no nosso aplicativo.
 
 **Regras de negócio**
 * O campo de busca deverá ter no máximo 50 caracteres.
-* O app irá dispor de botões para busca por relevância, categoria, em destaque e por avaliações dos outros clientes.
+* O app irá dispor de botões para busca por relevância, categoria, em destaque, por avaliações dos outros clientes e lojas que estão presentes no aplicativo.
 
 **Ator:** Cliente
 
@@ -175,4 +175,9 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 2.4.3|O ator seleciona um dos graus de avaliação de itens.
 2.4.4|O sistema mostra os itens que possuem o grau que o ator selecionou.
 2.4.5|O caso de uso é encerrado.
+**2.5**|O ator seleciona uma ou mais das opções de busca.|
+2.5.1|O ator seleciona a busca de lojas cadastradas no aplicativo.
+2.5.2|O sistema permite que o ator preencha o nome da loja no campo de busca.
+2.5.3|O sistema mostra as lojas .
+2.5.4|O caso de uso é encerrado.
 
