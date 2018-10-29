@@ -90,34 +90,38 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.2.6	|O caso de uso é encerrado.|
 
 ## UC02 - Autenticar Cliente
-**Descrição:** Esse caso de uso possui o objetivo de permitir que o usuário fa.
+**Descrição:** Esse caso de uso possui o objetivo de permitir que o usuário faça o login no sistema.
 
 **Regras de negócio**
-* O campo de busca deverá ter no máximo 50 caracteres.
-* O app irá dispor de botões para busca por relevância, categoria, em destaque e por avaliações dos outros clientes.
+* O campo de e-mail deve ter no máximo 50 caracteres, ser um email válido e seu preenchimento é obrigatório.
+* O campo senha deve ter no máximo 10 caracteres e no mínimo 6. O campo é obrigatório.
+* Os dois campos, respectivamente, devem corresponder exatamente ao email e senha do usuário.
 
-**Ator:** Cliente
+**Ator(es):** Cliente, Manter Cliente
 
 **Pré-Condições:** 
 
 * Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
-* Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
 
-**Pós-Condições:** Não se aplica.
 
-## **Tabela 03 - Fluxos UC03**
+**Pós-Condições:** Após se logar no sistema o usuário vai dispor de vários outros casos de uso.
+
+## **Tabela 03 - Fluxos UC02**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
-1|O usuário seleciona a opção de buscar.|
-2|A aplicação mostra as opções de busca e o campo de digitação para a busca por caracteres
-3|O usuário preenche o campo de busca.
-4|O usuário aperta o botão "Buscar".
-5|O sistema pesquisa pelos dados digitados no campo.
-6|O sistema mostra os itens que correspondem a busca.
+1|O usuário seleciona a opção de login|
+2|A aplicação mostra os campos de email e senha.
+3|O usuário preenche o campo de email e senha.
+4|O usuário aperta o botão "Logar".
+5|O sistema verifica, se os dados conferem com o email e senha do usuário.
+6|O sistema redireciona para a página principal, já com o usuário devidamente autenticado.
 7|O caso de uso é encerrado.
 
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**1.1**|PERGUNTAR PARA A PROFESSORA.|
 
 ## UC03 - Buscar Produto
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos que estão dispostos no nosso aplicativo.
