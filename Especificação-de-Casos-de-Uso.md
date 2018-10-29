@@ -89,6 +89,36 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.2.5	|O cadastro é excluído.|
 1.2.6	|O caso de uso é encerrado.|
 
+## UC02 - Autenticar Cliente
+**Descrição:** Esse caso de uso possui o objetivo de permitir que o usuário fa.
+
+**Regras de negócio**
+* O campo de busca deverá ter no máximo 50 caracteres.
+* O app irá dispor de botões para busca por relevância, categoria, em destaque e por avaliações dos outros clientes.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
+
+**Pós-Condições:** Não se aplica.
+
+## **Tabela 03 - Fluxos UC03**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O usuário seleciona a opção de buscar.|
+2|A aplicação mostra as opções de busca e o campo de digitação para a busca por caracteres
+3|O usuário preenche o campo de busca.
+4|O usuário aperta o botão "Buscar".
+5|O sistema pesquisa pelos dados digitados no campo.
+6|O sistema mostra os itens que correspondem a busca.
+7|O caso de uso é encerrado.
+
+
 ## UC03 - Buscar Produto
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos que estão dispostos no nosso aplicativo.
 
@@ -142,3 +172,16 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 2.4.4|O sistema mostra os itens que possuem o grau que o ator selecionou.
 2.4.5|O caso de uso é encerrado.
 
+## **Tabela 04 - Fluxos UC04**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator clica no botão de busca.|
+2|O ator preenche os campos de entrada e seleciona os filtros desejados.|
+3|O ator clica no botão confirma.| 
+4|O ator o sistema retorna a lista de resultados.|
+5|O caso de uso é encerrado.| 
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
