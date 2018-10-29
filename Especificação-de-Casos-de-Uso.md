@@ -129,3 +129,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 3|O ator clica no botão confirma.| 
 4|O ator o sistema retorna a lista de resultados.|
 5|O caso de uso é encerrado.| 
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
