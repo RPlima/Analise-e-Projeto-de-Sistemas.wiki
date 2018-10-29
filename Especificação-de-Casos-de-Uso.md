@@ -142,16 +142,3 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 2.4.4|O sistema mostra os itens que possuem o grau que o ator selecionou.
 2.4.5|O caso de uso é encerrado.
 
-## **Tabela 04 - Fluxos UC04**
-
-**ID** | **Fluxo Principal** |  
----------|------------|
-1|O ator clica no botão de busca.|
-2|O ator preenche os campos de entrada e seleciona os filtros desejados.|
-3|O ator clica no botão confirma.| 
-4|O ator o sistema retorna a lista de resultados.|
-5|O caso de uso é encerrado.| 
-
-**ID** | **Fluxo Alternativo** |  
----------|------------|
-*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
