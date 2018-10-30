@@ -107,7 +107,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **Pós-Condições:** Após se logar no sistema o usuário vai dispor de vários outros casos de uso.
 
-## **Tabela 03 - Fluxos UC02**
+## **Tabela 04 - Fluxos UC02**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -140,7 +140,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **Pós-Condições:** Não se aplica.
 
-## **Tabela 03 - Fluxos UC03**
+## **Tabela 05 - Fluxos UC03**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
