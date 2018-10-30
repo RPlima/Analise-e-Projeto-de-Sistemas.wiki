@@ -71,7 +71,7 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 **Questionário -** Durante a consumação dos Workshop's enquanto acontecia o coffee break de produtos veganos, foi disposto um totem que continha um questionário com perguntas para conhecer melhor os gostos e costumes dos participantes, além de alguns protótipos de tela que deveriam ser avaliados de acordo com a pergunta proposta no questionário.
 ![totem](https://user-images.githubusercontent.com/32462258/47694028-c9cfea80-dbda-11e8-8d0c-c69e7a473be7.png) 
 
-**Prototipação -** Como citado no tópico anterior, os protótipos foram apresentados durante a realização dos workshop's e estavam fixados no questionário disposto no totem. Segue os protótipos apresentados:
+**Prototipação -** Como citado no tópico anterior, os protótipos foram apresentados durante a realização dos workshop's e estavam fixados nos questionários. Segue os protótipos apresentados:
 
 ![telalogin](https://user-images.githubusercontent.com/32462258/47694476-92623d80-dbdc-11e8-92a5-98404f094587.png)
 ![admin](https://user-images.githubusercontent.com/32462258/47694477-92623d80-dbdc-11e8-99ba-1937cecd9a0a.png)
