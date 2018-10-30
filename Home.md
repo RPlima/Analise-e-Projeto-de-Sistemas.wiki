@@ -72,6 +72,7 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 ![totem](https://user-images.githubusercontent.com/32462258/47694028-c9cfea80-dbda-11e8-8d0c-c69e7a473be7.png) 
 
 **Prototipação -** Como citado no tópico anterior, os protótipos foram apresentados durante a realização dos workshop's e estavam fixados no questionário disposto no totem. Segue os protótipos apresentados:
+
 ![telalogin](https://user-images.githubusercontent.com/32462258/47694476-92623d80-dbdc-11e8-92a5-98404f094587.png)
 ![admin](https://user-images.githubusercontent.com/32462258/47694477-92623d80-dbdc-11e8-99ba-1937cecd9a0a.png)
 ![adminpedidos](https://user-images.githubusercontent.com/32462258/47694478-92fad400-dbdc-11e8-9b46-b5ddaad8e684.png)
@@ -79,7 +80,7 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 ![fechamendopedido](https://user-images.githubusercontent.com/32462258/47694480-92fad400-dbdc-11e8-9068-26e880c45f10.png)
 ![menuusuario](https://user-images.githubusercontent.com/32462258/47694481-93936a80-dbdc-11e8-908f-72d73d5cb0b5.png)
 ![vegfood6](https://user-images.githubusercontent.com/32462258/47694586-f258e400-dbdc-11e8-82d0-d4a39b1622da.png)
-![vegfood7](https://user-images.githubusercontent.com/32462258/47694587-f2f17a80-dbdc-11e8-9873-fda5785a00c6.png)
+
 
 
 # 6.Requisitos
