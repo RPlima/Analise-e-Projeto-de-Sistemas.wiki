@@ -9,6 +9,7 @@
 
 **Figura 01 - Diagrama de Casos de Uso - Ator: Cliente**
 
+![UC - Cliente](https://user-images.githubusercontent.com/32462258/47721668-6328ec00-dc2f-11e8-9ef3-a6e11bd59b4c.png)
 
 **Tabela 01 - Identificação e Priorização dos Casos de Uso**
 
