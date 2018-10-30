@@ -58,7 +58,14 @@ Nas regiões metropolitanas de São Paulo, Curitiba, Recife e Rio de Janeiro est
 * Comércio/Artesãos
  
 
-# 5. Técnicas para Levantamento de Requisitos (arrumar - Estefani ou Raphael)
+# 5. Técnicas para Levantamento de Requisitos
+O processo proposto consiste em uma ou mais atividades que permitem identificação das necessidades do usuário, de modo a se obter uma definição clara das características de um sistema. É uma etapa de grande relevância em um desenvolvimento de um projeto e que ao não ser direcionada e explorada corretamente, aumenta em grandes proporções a possibilidade da volta de questionamentos sobre o escopo pelos envolvidos.
+Dentre os métodos de extração existentes, no projeto em questão foram escolhidos os seguintes recursos:
+
+**JAD – Joint Application Design - ** Consiste em uma metodologia de definição de requisitos concebida pela IBM em 1977 e implantada no Brasil em 1982. Esta técnica é baseada em reuniões e permite que todos compartilhem a mesma visão do produto e vivenciem a mesma sensação de responsabilidade sobre seu desenvolvimento e sucesso.
+Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes envolvidas, utilizando recursos audiovisuais para facilitar a comunicação e o entendimento. Ademais foram analisados os problemas e as necessidades envolvidas no projeto, explorando ideias e soluções baseadas no consenso dos participantes, documentando os assuntos abordados e seus desfechos.
+**Workshop -** 
+
 
 2 Workshop's - Um voltado para os usuários e outro para os estabelecimentos(empresários).
 Nestes workshop's ocorrerá um brainstorming  com os participantes além de um questionário que terá 3 protótipos de tela para escolha da melhor opção para o design do produto. O questionário estará disposto em um totem durante o coffee break. 
