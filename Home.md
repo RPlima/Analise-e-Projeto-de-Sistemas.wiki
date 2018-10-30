@@ -4,11 +4,12 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-02/10/2018 | 0.1      | Inicio do Projeto |  Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-02/10/2018 | 0.2      | Definição da Justificativa, Concorrentes e a Pesquisa de Mercado | Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-03/10/2018 | 0.3      | Elucidação das Técnicas de Levantamentos de Requisitos e Estabelecimentos dos Stakeholders| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-09/10/2018 | 0.4      | Definição da Apresentação dos WorkShops e criação dos questionários para os Clientes e Estabelecimentos| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-18/10/2018 | 0.5      | Definição dos Requisitos Funcionais e não Funcionais| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+02/10/2018 | 1.0      | Inicio do Projeto |  Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+02/10/2018 | 1.1      | Definição da Justificativa, Concorrentes e a Pesquisa de Mercado | Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+03/10/2018 | 1.2      | Estabelecimentos dos Stakeholders| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+09/10/2018 | 1.3      | Definição da Apresentação dos WorkShops e criação dos questionários para os Clientes e Estabelecimentos| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+18/10/2018 | 1.4      | Definição dos Requisitos Funcionais e não Funcionais| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
+29/10/2018 | 1.5 |Elucidação das Técnicas de Levantamentos de Requisitos | Estefani Fujimoto
 
 ## Sumário
  
@@ -70,6 +71,10 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 
 **Questionário -** Durante a consumação dos Workshop's enquanto acontecia o coffee break de produtos veganos, foi disposto um totem que continha um questionário com perguntas para conhecer melhor os gostos e costumes dos participantes, além de alguns protótipos de tela que deveriam ser avaliados de acordo com a pergunta proposta no questionário.
 ![totem](https://user-images.githubusercontent.com/32462258/47694028-c9cfea80-dbda-11e8-8d0c-c69e7a473be7.png) 
+
+[Link com o questionário (Usuários)](https://goo.gl/forms/waZIj9933e8oPQZV2)
+
+[Link com o questionário (Empresas)](https://goo.gl/forms/MQcAR5tgHDIhsQgV2)
 
 **Prototipação -** Como citado no tópico anterior, os protótipos foram apresentados durante a realização dos workshop's e estavam fixados nos questionários. Segue os protótipos apresentados:
 
