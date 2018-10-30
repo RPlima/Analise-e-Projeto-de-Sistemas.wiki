@@ -19,7 +19,7 @@
 UC01 | Manter Cliente | Essencial |
 UC02 | Autenticar Cliente | Essencial | 
 UC03 | Buscar Produto | Essencial | 
-UC04 | Buscar Loja | Essencial | 
+UC04 | Acompanhar Pedido | Essencial | 
 UC05 | Efetuar Compra | Essencial | 
 UC06 | Realizar Pagamento |  Essencial |
 UC07 | Usar cupom | Importante |
@@ -167,7 +167,6 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos e lojas que estão dispostos no nosso aplicativo.
 
 **Regras de negócio**
-* O campo de busca deverá ter no máximo 50 caracteres.
 * O app irá dispor de botões para busca por relevância, categoria, em destaque, por avaliações dos outros clientes e lojas que estão presentes no aplicativo.
 
 **Ator:** Cliente
@@ -225,3 +224,23 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
 *- |O ator preencheu o campo e selecionou os filtros desejados. O sistema não conseguiu retornar nenhum resultado ou houve erro na busca. Desse modo, o sistema alerta o usuário que: "Não foi possível achar resultados correspondentes a busca".
+
+
+## UC04 - Acompanhar Pedido
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa verificar o status do pedido realizado pelo mesmo.
+
+**Regras de negócio**
+* Não se aplica.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* O Caso de UC06 - deve ter sido executado.
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* Se o usuário for utilizar o aplicativo em versão mobile, o acompanhar pedido só poderá ser realizado após o usuário se logar no sistema.
+
+**Pós-Condições:** Não se aplica.
+
+## **Tabela 06 - Fluxos UC04**
