@@ -73,16 +73,16 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
 *-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**1.1**	|O ator seleciona a opção logar|
-1.1.1	|O ator é autenticado e seleciona a opção editar.|
+**1.1**	|O ator seleciona a opção logar, execução do UC02 - Fluxo Principal|
+1.1.1	|O ator seleciona a opção editar.|
 1.1.2	|O ator edita as informações.|
 1.1.3	|O usuário aperta no botão "confirmar" para enviar os dados editados.|
 1.1.4	|O sistema verifica os dados digitados.|
 1.1.5	|A aplicação salva as alterações de edição.|
 1.1.6	|O sistema mostra uma mensagem de confirmação de edição.|
 1.1.7	|O caso de uso é encerrado.|
-**1.2**	|O ator seleciona a opção logar.|
-1.2.1	|O ator é autenticado e seleciona a opção excluir perfil.|
+**1.2**	|O ator seleciona a opção logar, execução do UC02 - Fluxo Principal|
+1.2.1	|O ator seleciona a opção excluir perfil.|
 1.2.2	|O aplicação mostra o formulário de motivo de exclusão.|
 1.2.3	|O sistema verifica se o campo foi preenchido.|
 1.2.4	|O sistema guarda os dados referente ao motivo de exclusão.|
@@ -121,7 +121,30 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
-**1.1**|PERGUNTAR PARA A PROFESSORA.|
+*-|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+*1.1*|O ator seleciona a opção esqueci a senha.
+1.1.1|O sistema redireciona para a página de "esqueci a senha".
+1.1.2|O ator preenche o campo de email.
+1.1.3|O sistema verifica se é dado digitado no campo é válido e envia os dados, no email do ator, para recuperação da senha.
+1.1.4|O caso de uso é encerrado.
+*1.2*|O ator seleciona a opção logar pelo facebook.
+1.2.1|O sistema redireciona os para o facebook, fazendo a autenticação do ator.
+1.2.2|O sistema loga o usuário aplicativo.
+1.2.3|O caso de uso é encerrado.
+*1.3*|O ator seleciona a opção logar pela conta google.
+1.3.1|O sistema redireciona os para o conta google, fazendo a autenticação do ator.
+1.3.2|O sistema loga o usuário aplicativo.
+1.3.3|O caso de uso é encerrado.
+*1.4*|O ator seleciona "Novo aqui? Cadastra-se".
+1.4.1|O caso de uso UC01-Fluxo Principal é acionado.
+1.4.2|O caso de uso é encerrado. 
+*1.5*|O ator seleciona o check-box "Lembrar-me".
+1.5.1|O ator preenche os campos de email e senha.
+1.5.2|O sistema valida o email.
+1.5.3|O ator clica no botão de "Login".
+1.5.4|O sistema autentica e guarda as informações, para que posteriori o ator não necessite preencher os dados ao ser autenticado no sistema.
+1.5.5|O caso de uso é encerrado.
+
 
 ## UC03 - Buscar Produto/Loja
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos e lojas que estão dispostos no nosso aplicativo.
