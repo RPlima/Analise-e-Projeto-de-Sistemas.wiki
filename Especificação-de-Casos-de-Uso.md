@@ -156,6 +156,12 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.5.4|O sistema autentica e guarda as informações, para que posteriori o ator não necessite preencher os dados ao ser autenticado no sistema.
 1.5.5|O caso de uso é encerrado.
 
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|O ator preenche incorretamente os campos de cadastros.
+3.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
+3.1.2|O caso de uso é encerrado.
+
 
 ## UC03 - Buscar Produto/Loja
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa buscar os produtos e lojas que estão dispostos no nosso aplicativo.
@@ -212,6 +218,10 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **2.5**|O ator seleciona uma ou mais das opções de busca.|
 2.5.1|O ator seleciona a busca de lojas cadastradas no aplicativo.
 2.5.2|O sistema permite que o ator preencha o nome da loja no campo de busca.
-2.5.3|O sistema mostra as lojas .
-2.5.4|O caso de uso é encerrado.
+2.5.3|O ator preenche o campo de busca e clica no botão buscar.
+2.5.4|O sistema mostra as lojas.
+2.5.5|O caso de uso é encerrado.
 
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |O ator preencheu o campo e selecionou os filtros desejados. O sistema não conseguiu retornar nenhum resultado ou houve erro na busca. Desse modo, o sistema alerta o usuário que: "Não foi possível achar resultados correspondentes a busca".
