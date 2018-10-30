@@ -79,7 +79,7 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 ![criaritem](https://user-images.githubusercontent.com/32462258/47694479-92fad400-dbdc-11e8-8f1c-1d487a36dad6.png)
 ![fechamendopedido](https://user-images.githubusercontent.com/32462258/47694480-92fad400-dbdc-11e8-9068-26e880c45f10.png)
 ![menuusuario](https://user-images.githubusercontent.com/32462258/47694481-93936a80-dbdc-11e8-908f-72d73d5cb0b5.png)
-![vegfood6](https://user-images.githubusercontent.com/32462258/47694741-ace8e680-dbdd-11e8-8d9e-32bb8b70fbab.png)
+![vegfood6](https://user-images.githubusercontent.com/32462258/47694789-e3befc80-dbdd-11e8-83dd-66aecf392fdd.png)
 ![vegfood4](https://user-images.githubusercontent.com/32462258/47694676-6abfa500-dbdd-11e8-8f42-9bc67009d388.png)
 
 
