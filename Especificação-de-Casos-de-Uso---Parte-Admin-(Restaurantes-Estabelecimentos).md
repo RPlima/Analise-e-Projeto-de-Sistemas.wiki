@@ -223,3 +223,66 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 4.1.4.1 |O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
 **4.2.3**|O ator confirma que deseja excluir, mas ocorre erro na exclusão.
 4.2.3.1|O sistema retorna mensagem de falha na exclusão da categoria.
+
+
+## UC01 - Manter Restaurante - Alterar Tempo de Entrega
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa realizar a edição do tempo de entrega.
+
+**Regra de Negócio:**
+O campo tempo médio de entrega é obrigatório e em formato texto, aceitando no máximo 40 caracteres.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** O software realiza a edição referente ao tempo de entrega no restaurante logado.
+
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O Admin escolhe no menu lateral o botão “Tempo de Entrega”.
+2|O sistema busca o tempo de entrega cadastrado referente ao restaurante logado.
+3|O sistema retorna as categorias cadastradas.
+4|O Admin clica no botão “Criar nova Categoria” do menu lateral.
+5|O sistema mostra um formulário com informações para cadastrar nova categoria.
+6|O Admin insere as informações sobre a categoria.
+7|O Admin clica no botão salvar.
+8|O sistema salva a categoria.
+10|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**4.1**	|Admin clica no botão “editar” após encontrar a categoria.|
+4.1.1	|O sistema irá encontrar o ID correspondente a categoria.
+4.1.2	|O sistema abre a tela de edição de categoria com os campos correspondentes ao retorno do banco de dados preenchidos.|
+4.1.3	|O Admin edita os campos que deseja alterar.|
+4.1.4	|O Admin clica em editar.
+4.1.5	|O sistema salva a alteração da categoria.
+4.1.6	|O caso de uso se encerra.
+**4.2**	|O ator clica no botão “excluir” após encontrar o produto.
+4.2.1	|O sistema confirma se deseja realmente excluir.
+4.2.2	|O ator escolhe se deseja ou não excluir.
+4.2.3	|O sistema mostra mensagem de excluído com sucesso se a opção que o Admin escolheu é sim e se for não, será retornado a página da listagem dos produtos.
+4.2.4	|O caso de uso se encerra.
+**4.3**	|O Admin clica no campo de busca na parte superior e digita o produto que deseja buscar.
+4.3.1	|O sistema retorna o que foi correspondente ao buscado a medida que o ator digita.
+4.3.2	|O caso de uso se encerra.
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+3.1.2|O caso de uso é encerrado.
+**7.1**|O ator não preenche algum campo obrigatório.
+7.1.1|O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+7.1.2|O caso de uso é encerrado.
+**4.1.4**|O ator clica em editar sem preencher campos obrigatórios.
+4.1.4.1 |O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+**4.2.3**|O ator confirma que deseja excluir, mas ocorre erro na exclusão.
+4.2.3.1|O sistema retorna mensagem de falha na exclusão da categoria.
