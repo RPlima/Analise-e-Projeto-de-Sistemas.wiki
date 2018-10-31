@@ -76,12 +76,21 @@ Promoção|Preenchimento opcional, campo de valor percentual de desconto.
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
 *-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**3.1**	|O ator clica em “Esqueceu senha ?”|
-3.1.1	|O sistema abre uma tela para o ator colocar o email cadastrado.|
-3.1.2	|O ator coloca o email cadastrado.|
-3.1.3	|O sistema verifica se existe o email informado no sistema.|
-3.1.4	|Caso exista o email será enviado login e senha ao email fornecido.|
-3.1.5	|O caso de uso é encerrado.|
+**4.1**	|Admin clica no botão “editar” após encontrar o produto.|
+4.1.1	|O sistema irá encontrar o ID correspondente ao produto.
+4.1.2	|O sistema abre a tela de edição de produto com os campos correspondentes ao retorno do banco de dados preenchidos.|
+4.1.3	|O Admin edita os campos que deseja alterar.|
+4.1.4	|O Admin clica em editar.
+4.1.5	|O sistema salva a alteração do produto.
+4.1.6	|O caso de uso se encerra.
+**4.2**	|O ator clica no botão “excluir” após encontrar o produto.
+4.2.1	|O sistema confirma se deseja realmente excluir.
+4.2.2	|O ator escolhe se deseja ou não excluir.
+4.2.3	|O sistema mostra mensagem de excluído com sucesso se a opção que o Admin escolheu é sim e se for não, será retornado a página da listagem dos produtos.
+4.2.4	|O caso de uso se encerra.
+**4.3**	|O Admin clica no campo de busca na parte superior e digita o produto que deseja buscar.
+4.3.1	|O sistema retorna o que foi correspondente ao buscado a medida que o ator digita.
+4.3.2	|O caso de uso se encerra.
 
 
 **ID** | **Fluxo Exceção** |  
@@ -96,14 +105,13 @@ Promoção|Preenchimento opcional, campo de valor percentual de desconto.
 
 **Campos** | **Especificações** |  
 ---------|------------|
-1|O Admin clica no botão “Cardápio” no menu lateral.|
-2|O sistema realiza a busca de todos os produtos cadastrados referentes ao restaurante logado.
-3|O sistema retorna os produtos cadastrados.
-4|O Admin clica no botão logar.
-5|O sistema verifica se existe correspondência no banco de dados do login e senha fornecidos.
-6|Se o sistema encontrar login e senha idêntico ao fornecido, o Admin será redirecionado para a tela inicial.
-7|O caso de uso é encerrado.
-
+Nome|Preenchimento obrigatório - No mínimo 3 e no máximo 300 caracteres.|
+Categoria|Preenchimento obrigatório - No mínimo 6 e no máximo 150 caracteres.
+Descrição|Preenchimento opcional - Máximo 400 caracteres.
+Preço|Preenchimento obrigatório – campo decimal.
+Imagem do produto|Preenchimento opcional – campo .png ou .jpg 
+Complementos|Preenchimento opcional – campo com retorno do banco de dados dos produtos cadastrados e com possibilidade de cadastro de mais de um produto.
+Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Ator:** Admin (Restaurante/Estabelecimento)
 
@@ -120,10 +128,13 @@ Promoção|Preenchimento opcional, campo de valor percentual de desconto.
 1|O Admin clica no botão “Cardápio” no menu lateral.|
 2|O sistema realiza a busca de todos os produtos cadastrados referentes ao restaurante logado.
 3|O sistema retorna os produtos cadastrados.
-4|O Admin clica no botão logar.
-5|O sistema verifica se existe correspondência no banco de dados do login e senha fornecidos.
-6|Se o sistema encontrar login e senha idêntico ao fornecido, o Admin será redirecionado para a tela inicial.
-7|O caso de uso é encerrado.
+4|O Admin clica no botão “Criar Item” do menu lateral.
+5|O sistema mostra um formulário com informações para cadastrar novo produto.
+6|O Admin insere as informações sobre o produto.
+7|O Admin clica no botão salvar.
+8|O sistema verifica os campos digitados.
+9|O sistema salva o produto.
+10|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
