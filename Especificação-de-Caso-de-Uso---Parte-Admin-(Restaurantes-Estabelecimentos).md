@@ -58,9 +58,61 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
-1|O ator abre o sistema do VegFood destinado para o Admin do restaurante/estabelecimento.|
-2|O sistema abre a página de autenticação.
-3|O ator insere login e senha.
+Nome|O ator abre o sistema do VegFood destinado para o Admin do restaurante/estabelecimento.|
+Categoria|O sistema abre a página de autenticação.
+Descrição|O ator insere login e senha.
+Preço|O Admin clica no botão logar.
+Imagem do produto|Preenchimento obrigatório, campo decimal 
+Complementos|Preenchimento opcional, campo com possibilidade de seleção de produtos cadastrados.
+Promoção|Preenchimento opcional, campo de valor percentual de desconto.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**3.1**	|O ator clica em “Esqueceu senha ?”|
+3.1.1	|O sistema abre uma tela para o ator colocar o email cadastrado.|
+3.1.2	|O ator coloca o email cadastrado.|
+3.1.3	|O sistema verifica se existe o email informado no sistema.|
+3.1.4	|Caso exista o email será enviado login e senha ao email fornecido.|
+3.1.5	|O caso de uso é encerrado.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**5.1**|O ator preenche incorretamente o campo login ou senha.
+5.1.1|O sistema verifica os dados dos campos e retorna o alerta de login incorreto, senha incorreta ou falta de preenchimento dos campos login ou senha, dependendo da resposta da verificação.
+5.1.2|O caso de uso é encerrado.
+
+
+## UC01 - Manter Produto
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se realizar o cadastro, busca, edição e exclusão de um produto.
+
+**Campos** | **Especificações** |  
+---------|------------|
+1|O Admin clica no botão “Cardápio” no menu lateral.|
+2|O sistema realiza a busca de todos os produtos cadastrados referentes ao restaurante logado.
+3|O sistema retorna os produtos cadastrados.
+4|O Admin clica no botão logar.
+5|O sistema verifica se existe correspondência no banco de dados do login e senha fornecidos.
+6|Se o sistema encontrar login e senha idêntico ao fornecido, o Admin será redirecionado para a tela inicial.
+7|O caso de uso é encerrado.
+
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+*Ter cadastrado ao menos uma categoria.
+
+**Pós-Condições:** Software realiza o cadastro, edição e exclusão do produto.
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O Admin clica no botão “Cardápio” no menu lateral.|
+2|O sistema realiza a busca de todos os produtos cadastrados referentes ao restaurante logado.
+3|O sistema retorna os produtos cadastrados.
 4|O Admin clica no botão logar.
 5|O sistema verifica se existe correspondência no banco de dados do login e senha fornecidos.
 6|Se o sistema encontrar login e senha idêntico ao fornecido, o Admin será redirecionado para a tela inicial.
@@ -77,12 +129,8 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 3.1.5	|O caso de uso é encerrado.|
 
 
-**ID** | **Fluxo de Exceção** |  
+**ID** | **Fluxo Exceção** |  
 ---------|------------|
-****|O ator seleciona a opção excluir.
-1.2.1.1.1|O sistema não consegue excluir as os dados cadastras do ator no sistema.
-1.2.1.1.2|O sistema alerta o usuário que não foi possível deletar seus dados e pede para: "aguardar uns minutos e tentar novamente".
-1.2.1.1.3|O caso de uso é encerrado.
-**4.1**|O ator preenche incorretamente os campos de cadastros.
-4.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
-4.1.2|O caso de uso é encerrado.
+**5.1**|O ator preenche incorretamente o campo login ou senha.
+5.1.1|O sistema verifica os dados dos campos e retorna o alerta de login incorreto, senha incorreta ou falta de preenchimento dos campos login ou senha, dependendo da resposta da verificação.
+5.1.2|O caso de uso é encerrado.
