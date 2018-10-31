@@ -2,8 +2,15 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 25/10/2018 | 1.0      | Elaboração dos diagramas de Caso de Uso |  Bianca Forbeci, Estefani Fujimoto, Raphael Lima. 
-27/10/2018 | 1.1      | Elaboração da especificação de Caso de Uso - Manter Cliente|Estefani Fujimoto.
-28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Buscar Produto|Raphael de Lima Santana.
+27/10/2018 | 1.1      | Elaboração da especificação de Caso de Uso - Autenticar Admin|Bianca Forbeci.
+27/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Manter Produto|Bianca Forbeci.
+28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Verificar Avaliação de Cliente|Bianca Forbeci.
+- | 1.2      | Elaboração da especificação de Caso de Uso - Verificar Status Pedido|Bianca Forbeci.
+- | 1.2      | Elaboração da especificação de Caso de Uso - Manter Categoria|Bianca Forbeci.
+- | 1.2      | Elaboração da especificação de Caso de Uso - Manter Restaurante|Bianca Forbeci.
+- | 1.2      | Elaboração da especificação de Caso de Uso - Analisar Fatura|Elaine.
+-| 1.2      | Elaboração da especificação de Caso de Uso - Manter Ajuda|Elaine
+- | 1.2      | Elaboração da especificação de Caso de Uso - Reporta Erro|Elaine
 
 <p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Admin-Restaurantes/Estabelecimentos" e seus respectivos casos de uso.</p>
 
