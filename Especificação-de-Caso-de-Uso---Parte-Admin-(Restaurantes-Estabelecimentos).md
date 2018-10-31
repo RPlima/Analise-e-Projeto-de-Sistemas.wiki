@@ -5,29 +5,28 @@
 27/10/2018 | 1.1      | Elaboração da especificação de Caso de Uso - Manter Cliente|Estefani Fujimoto.
 28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Buscar Produto|Raphael de Lima Santana.
 
-<p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Cliente" e seus respectivos casos de uso.</p>
+<p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Admin-Restaurantes/Estabelecimentos" e seus respectivos casos de uso.</p>
 
-**Figura 01 - Diagrama de Casos de Uso - Ator: Cliente**
+**Figura 01 - Diagrama de Casos de Uso - Ator: Admin-Restaurantes/Estabelecimentos**
 
-![UC - Cliente](https://user-images.githubusercontent.com/32462258/47721668-6328ec00-dc2f-11e8-9ef3-a6e11bd59b4c.png)
+![casodeuso](https://user-images.githubusercontent.com/36732444/47789146-8cf71700-dcf2-11e8-82a7-86364d64c1fb.png)
+
 
 **Tabela 01 - Identificação e Priorização dos Casos de Uso**
 
 
 **Identificador** | **Caso de Uso** |  **Prioridade** | 
 ---------|------------|------------|
-UC01 | Manter Cliente | Essencial |
-UC02 | Autenticar Cliente | Essencial | 
-UC03 | Buscar Produto | Essencial | 
-UC04 | Acompanhar Pedido | Essencial | 
-UC05 | Efetuar Compra | Essencial | 
-UC06 | Realizar Pagamento |  Essencial |
-UC07 | Usar cupom | Importante |
-UC08 | Ver Histórico Pedido | Importante | 
-UC09 | Manter Favorito |  Desejável |  
-UC10 | Manter indicação de loja | Desejável |
-UC11 | Manter avaliação |  Desejável | 
-UC12 | Manter aviso | Desejável | 
+UC01 | Autenticar Admin | Essencial |
+UC02 | Manter Produto | Importante | 
+UC03 | Verificar Avaliação de Cliente | Desejável | 
+UC04 | Verificar Status Pedido | Desejável | 
+UC05 | Manter Categoria | Importante | 
+UC06 | Analisar Fatura |  Desejável |
+UC07 | Manter Ajuda | Desejável |
+UC08 | Reportar Erro | Desejável | 
+UC09 | Manter Restaurante |  Importante |  
+
 
 **Tabela 02 - Prioridades e suas definições**
 
@@ -38,60 +37,49 @@ Importante | Sem o qual o sistema entra em funcionamento, mas de forma não sati
 Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem ele.   | 
 # Especificação de caso de Uso
 O Caso de uso é uma técnica de especificação que ilustra uma seqüência de ações que o sistema deve realizar para produzir uma resposta para um ator. A seguir faremos a especificação dos casos de uso citados na tabela 01.
-## UC01 - Manter Cliente
-**Descrição:** O objetivo é permitir que o cliente ao utilizar o sistema na versão web ou mobile possa realizar seu cadastro, editar seus dados e excluir seu perfil.
+## UC01 - Autenticar Admin
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se autenticar no sistema através de login e senha.
 
 **Regras de negócio**
-* O campo nome tem o preenchimento obrigatório e deve ter no mínimo 2 caracteres e no máximo 50 caracteres
-* O campo e-mail tem o preenchimento obrigatório e deve ter formato válido como no exemplo: email@exemplo.com.
-* O campo senha tem o preenchimento obrigatório e deve ter no mínimo 6 caracteres e no máximo 10, aceitando caracteres especiais, letras e números.
-* O campo confirmação de senha tem o preenchimento obrigatório e seu preenchimento deve ser idêntico ao do campo senha.
-* O campo telefone tem o preenchimento obrigatório 
-* O campo endereço tem o preenchimento obrigatório e deve ter no  máximo 90 caracteres.
+* O campo login tem o preenchimento obrigatório e deve ter no mínimo 6 caracteres e no máximo 15 caracteres.
+* O campo senha tem o preenchimento obrigatório e deve ter pelo menos uma letra maiúscula e um caracter especial.
+* O login e a senha devem ser o mesmo disponibilizado pelo VegFood para o estabelecimento.
 
-**Ator:** Cliente
+**Ator:** Admin (Restaurante/Estabelecimento)
 
 **Pré-Condições:** 
-* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
-* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O admin do restaurante/estabelecimento tem que ter feito o pré-cadastro no VegFood e estar cadastrado no sistema pelo VegFood após aprovado a requisição.
+* O admin do restaurante/estabelecimento tem que possuir login e senha para autenticar no sistema.
 
-**Pós-Condições:** Não se aplica.
+
+**Pós-Condições:** Software autenticado e disponível para o restaurante/estabelecimento utilizar.
 
 ## **Tabela 03 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
-1|O ator seleciona a opção de cadastrar.|
-2|A aplicação mostra o formulário de cadastro de usuário.
-3|O ator preenche os campos de cadastro.
-4|O usuário aperta no botão "confirmar" para enviar seus dados.
-5|O sistema verifica os dados digitados.
-6|O sistema guarda os dados do usuário.
-7|O ator é redirecionado para página inicial e o sistema retorna mensagem de sucesso de cadastro.
-8|O caso de uso é encerrado.
+1|O ator abre o sistema do VegFood destinado para o Admin do restaurante/estabelecimento.|
+2|O sistema abre a página de autenticação.
+3|O ator insere login e senha.
+4|O Admin clica no botão logar.
+5|O sistema verifica se existe correspondência no banco de dados do login e senha fornecidos.
+6|Se o sistema encontrar login e senha idêntico ao fornecido, o Admin será redirecionado para a tela inicial.
+7|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
-*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**1.1**	|O ator seleciona a opção logar, execução do UC02 - Fluxo Principal|
-1.1.1	|O ator seleciona a opção editar.|
-1.1.2	|O ator edita as informações.|
-1.1.3	|O usuário aperta no botão "confirmar" para enviar os dados editados.|
-1.1.4	|O sistema verifica os dados digitados.|
-1.1.5	|A aplicação salva as alterações de edição.|
-1.1.6	|O sistema mostra uma mensagem de confirmação de edição.|
-1.1.7	|O caso de uso é encerrado.|
-**1.2**	|O ator seleciona a opção logar, execução do UC02 - Fluxo Principal|
-1.2.1	|O ator seleciona a opção excluir perfil.|
-1.2.2	|O aplicação mostra o formulário de motivo de exclusão.|
-1.2.3	|O sistema verifica se o campo foi preenchido.|
-1.2.4	|O sistema guarda os dados referente ao motivo de exclusão.|
-1.2.5	|O cadastro é excluído.|
-1.2.6	|O caso de uso é encerrado.|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**3.1**	|O ator clica em “Esqueceu senha ?”|
+3.1.1	|O sistema abre uma tela para o ator colocar o email cadastrado.|
+3.1.2	|O ator coloca o email cadastrado.|
+3.1.3	|O sistema verifica se existe o email informado no sistema.|
+3.1.4	|Caso exista o email será enviado login e senha ao email fornecido.|
+3.1.5	|O caso de uso é encerrado.|
+
 
 **ID** | **Fluxo de Exceção** |  
 ---------|------------|
-**1.2.1.1**|O ator seleciona a opção excluir.
+****|O ator seleciona a opção excluir.
 1.2.1.1.1|O sistema não consegue excluir as os dados cadastras do ator no sistema.
 1.2.1.1.2|O sistema alerta o usuário que não foi possível deletar seus dados e pede para: "aguardar uns minutos e tentar novamente".
 1.2.1.1.3|O caso de uso é encerrado.
