@@ -65,39 +65,30 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
-Nome|O ator abre o sistema do VegFood destinado para o Admin do restaurante/estabelecimento.|
-Categoria|O sistema abre a página de autenticação.
-Descrição|O ator insere login e senha.
-Preço|O Admin clica no botão logar.
-Imagem do produto|Preenchimento obrigatório, campo decimal 
-Complementos|Preenchimento opcional, campo com possibilidade de seleção de produtos cadastrados.
-Promoção|Preenchimento opcional, campo de valor percentual de desconto.
+1|O ator abre o sistema do VegFood destinado para o Admin do restaurante/estabelecimento.
+2|O sistema abre a página de autenticação.
+3|O ator insere login e senha.
+4|O Admin clica no botão logar.
+5|O sistema verifica se existe correspondência no banco de dados do login e senha fornecidos.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
 *-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**4.1**	|Admin clica no botão “editar” após encontrar o produto.|
-4.1.1	|O sistema irá encontrar o ID correspondente ao produto.
-4.1.2	|O sistema abre a tela de edição de produto com os campos correspondentes ao retorno do banco de dados preenchidos.|
-4.1.3	|O Admin edita os campos que deseja alterar.|
-4.1.4	|O Admin clica em editar.
-4.1.5	|O sistema salva a alteração do produto.
-4.1.6	|O caso de uso se encerra.
-**4.2**	|O ator clica no botão “excluir” após encontrar o produto.
-4.2.1	|O sistema confirma se deseja realmente excluir.
-4.2.2	|O ator escolhe se deseja ou não excluir.
-4.2.3	|O sistema mostra mensagem de excluído com sucesso se a opção que o Admin escolheu é sim e se for não, será retornado a página da listagem dos produtos.
-4.2.4	|O caso de uso se encerra.
-**4.3**	|O Admin clica no campo de busca na parte superior e digita o produto que deseja buscar.
-4.3.1	|O sistema retorna o que foi correspondente ao buscado a medida que o ator digita.
-4.3.2	|O caso de uso se encerra.
-
+**3.1**	|O Admin clica em “Esqueceu senha ?”
+3.1.1	|O sistema abre uma tela para o ator colocar o email cadastrado.
+3.1.2	|O ator coloca o email cadastrado.
+3.1.3	|O sistema verifica se existe o email informado cadastrado no sistema.
+3.1.4	|Caso exista o email será enviado login e senha, do contrário, é informado que não existe email fornecido cadastrado.
 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
 **5.1**|O ator preenche incorretamente o campo login ou senha.
 5.1.1|O sistema verifica os dados dos campos e retorna o alerta de login incorreto, senha incorreta ou falta de preenchimento dos campos login ou senha, dependendo da resposta da verificação.
 5.1.2|O caso de uso é encerrado.
+
+
+
+
 
 
 ## UC01 - Manter Produto
@@ -132,23 +123,103 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 5|O sistema mostra um formulário com informações para cadastrar novo produto.
 6|O Admin insere as informações sobre o produto.
 7|O Admin clica no botão salvar.
-8|O sistema verifica os campos digitados.
-9|O sistema salva o produto.
+8|O sistema salva o produto.
 10|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
 *-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**3.1**	|O ator clica em “Esqueceu senha ?”|
-3.1.1	|O sistema abre uma tela para o ator colocar o email cadastrado.|
-3.1.2	|O ator coloca o email cadastrado.|
-3.1.3	|O sistema verifica se existe o email informado no sistema.|
-3.1.4	|Caso exista o email será enviado login e senha ao email fornecido.|
-3.1.5	|O caso de uso é encerrado.|
+**4.1**	|Admin clica no botão “editar” após encontrar o produto.|
+4.1.1	|O sistema irá encontrar o ID correspondente ao produto.
+4.1.2	|O sistema abre a tela de edição de produto com os campos correspondentes ao retorno do banco de dados preenchidos.|
+4.1.3	|O Admin edita os campos que deseja alterar.|
+4.1.4	|O Admin clica em editar.
+4.1.5	|O sistema salva a alteração do produto.
+4.1.6	|O caso de uso se encerra.
+**4.2**	|O ator clica no botão “excluir” após encontrar o produto.
+4.2.1	|O sistema confirma se deseja realmente excluir.
+4.2.2	|O ator escolhe se deseja ou não excluir.
+4.2.3	|O sistema mostra mensagem de excluído com sucesso se a opção que o Admin escolheu é sim e se for não, será retornado a página da listagem dos produtos.
+4.2.4	|O caso de uso se encerra.
+**4.3**	|O Admin clica no campo de busca na parte superior e digita o produto que deseja buscar.
+4.3.1	|O sistema retorna o que foi correspondente ao buscado a medida que o ator digita.
+4.3.2	|O caso de uso se encerra.
 
 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
-**5.1**|O ator preenche incorretamente o campo login ou senha.
-5.1.1|O sistema verifica os dados dos campos e retorna o alerta de login incorreto, senha incorreta ou falta de preenchimento dos campos login ou senha, dependendo da resposta da verificação.
-5.1.2|O caso de uso é encerrado.
+**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+3.1.2|O caso de uso é encerrado.
+**7.1**|O ator não preenche algum campo obrigatório.
+7.1.1|O sistema retorna que deu erro de conexão com o banco de dados.
+7.1.2|O caso de uso é encerrado.
+**4.1.4**|O ator clica em editar sem preencher campos obrigatórios.
+4.1.4.1 |O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+**4.2.3**|O ator confirma que deseja excluir, mas ocorre erro na exclusão.
+4.2.3.1|O sistema retorna mensagem de falha na exclusão do produto.
+
+
+
+
+
+## UC01 - Manter Categoria
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se realizar o cadastro, busca, edição e exclusão de uma categoria.
+
+**Regra de Negócio:**
+
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** Software realiza o cadastro, edição e exclusão de categoria.
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O Admin clica no botão “Categorias” no menu lateral.|
+2|O sistema realiza a busca de todas as categorias cadastradas referentes ao restaurante logado.
+3|O sistema retorna as categorias cadastradas.
+4|O Admin clica no botão “Criar nova Categoria” do menu lateral.
+5|O sistema mostra um formulário com informações para cadastrar nova categoria.
+6|O Admin insere as informações sobre a categoria.
+7|O Admin clica no botão salvar.
+8|O sistema salva a categoria.
+10|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**4.1**	|Admin clica no botão “editar” após encontrar a categoria.|
+4.1.1	|O sistema irá encontrar o ID correspondente a categoria.
+4.1.2	|O sistema abre a tela de edição de categoria com os campos correspondentes ao retorno do banco de dados preenchidos.|
+4.1.3	|O Admin edita os campos que deseja alterar.|
+4.1.4	|O Admin clica em editar.
+4.1.5	|O sistema salva a alteração da categoria.
+4.1.6	|O caso de uso se encerra.
+**4.2**	|O ator clica no botão “excluir” após encontrar o produto.
+4.2.1	|O sistema confirma se deseja realmente excluir.
+4.2.2	|O ator escolhe se deseja ou não excluir.
+4.2.3	|O sistema mostra mensagem de excluído com sucesso se a opção que o Admin escolheu é sim e se for não, será retornado a página da listagem dos produtos.
+4.2.4	|O caso de uso se encerra.
+**4.3**	|O Admin clica no campo de busca na parte superior e digita o produto que deseja buscar.
+4.3.1	|O sistema retorna o que foi correspondente ao buscado a medida que o ator digita.
+4.3.2	|O caso de uso se encerra.
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+3.1.2|O caso de uso é encerrado.
+**7.1**|O ator não preenche algum campo obrigatório.
+7.1.1|O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+7.1.2|O caso de uso é encerrado.
+**4.1.4**|O ator clica em editar sem preencher campos obrigatórios.
+4.1.4.1 |O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+**4.2.3**|O ator confirma que deseja excluir, mas ocorre erro na exclusão.
+4.2.3.1|O sistema retorna mensagem de falha na exclusão da categoria.
