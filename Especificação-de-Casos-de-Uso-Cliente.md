@@ -177,7 +177,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 * Se o usuário for utilizar o aplicativo em versão mobile, a busca só poderá ser realizada após o usuário se logar no sistema.
 
-**Pós-Condições:** Não se aplica.
+**Pós-Condições:** Mostrar o que foi buscado pelo ator(Estabelecimento, produtos).
 
 ## **Tabela 05 - Fluxos UC03**
 
@@ -269,8 +269,28 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa comprar os produtos disponibilizados pelos estabelecimentos no nosso app.
 
 **Regras de negócio**
-* O campo quantidade do produto é um int, esse campo não receber um valor menor que 0.
-* O 
+* O campo quantidade do produto é um tipo int, esse campo não pode receber um valor menor que 0.
+* O campo quantidade do produto pode ser alterado de acordo com o desejo do usuário.
+* O usuário pode retirar um pedido da compra, se assim ele desejar.
+* Sempre que o campo quantidade do produto for alterado isso irá refletir no preço total.
+* O campo preço do produto não pode ser alterado pelo usuário.
+* O campo preço só pode ser tipo decimal.
+* O total da compra é tipo decimal e não pode ser alterado pelo usuário.
+* O tipo de pagamento terá duas opções, cartão ou dinheiro e poderá ser trocado antes de finalizar a compra.
+* O usuário pode alterar o endereço de entrega.
+* Os campos do endereço de entrega são obrigatórios.
+* O campo Logradouro é do tipo string que aceita 50 caracteres.
+* O número da residência será do tipo int.
+* O CEP será do tipo string.
+* Se a forma de pagamento for em cartão, haverá os campos Número do cartão, Validade, CVV, Nome do Titular, CPF do Titular. Esses campos serão obrigatórios.
+*O campo número do cartão é do tipo string que tem limite máximo de 16 caracteres.
+*O campo validade é do tipo datetime.
+*O campo CVV é do tipo int e com tamanho limite de 3 dígitos.
+*O campo nome do titular é do tipo string.
+*O campo CPF é do tipo string com tamanho igual à 11 dígitos.
+*Os dados do cartão poderão ser trocados antes de finalizar a compra.
+*O usuário pode usar cupons de descontos que influenciam no preço total da compra.
+
 
 **Ator:** Cliente
 
@@ -286,8 +306,52 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
+1|O ator seleciona um estabelecimento no app.|
+2|O sistema mostra os produtos do estabelecimento e seus preços.
+3|O ator seleciona os produtos que ele deseja.
+4|O sistema adiciona os produtos escolhidos no carrinho.
+5|O ator seleciona a opção ir para o carrinho
+6|O sistema redireciona o ator para a sessão do carrinho.
+7|O sistema mostra os produtos que o ator selecionou, suas quantidades, o preço final de cada produto e o preço total do carrinho.
+8|O sistema permite que o usuário altere a quantidade, retire ou adicione um produto no carrinho.
+9|O sistema permite que o ator adicione um endereço de entrega.
+10|O ator seleciona a opção adicionar/alterar endereço de entrega.
+11|O ator adiciona o endereço de entrega.
+12|O ator adiciona um cupom de desconto ou não na compra.
+13|O sistema verifica se pode adicionar este cupom a compra.
+14|O sistema permite que o ator selecione um dos tipos de pagamento, cartão ou em dinheiro.
+15|O ator seleciona a forma de pagamento em cartão.
+16|O sistema mostra os campos que o usuário precisa preencher para adicionar um cartão.
+17|O ator preenche os campos do cartão.
+18|O sistema envia os dados para um banco e verifica sua validade.
+19|Caso o sistema bancário confirme a validade dos dados cartão, o sistema libera para efetuar a compra.
+20|O ator seleciona a opção finalizar a compra.
+21|O caso de uso é encerrado.
 
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**10.1**|O ator seleciona a opção adicionar/alterar endereço de entrega.|
+10.1.1|O ator seleciona altera os dados do endereço de entrega.
+10.1.2|O ator preenche os campos do endereço de entrega.
+10.1.3|O sistema valida os dados de entrega.
+10.1.4|O ator seleciona a opção concluir.
+10.1.3|O caso de uso é encerrado.
+**10.2**|O ator seleciona a opção adicionar/alterar endereço de entrega.
+10.2.1|O ator seleciona a opção excluir um endereço.
+10.2.2|O sistema verifica se pode há mais de um endereço cadastrado pelo ator.
+10.2.3|Se o sistema verifica que há somente um endereço, ele irá impedir sua exclusão.
+10.2.4|O caso de uso é encerrado.
+**14.1**|O sistema permite que o ator selecione um dos tipos de pagamento, cartão ou em dinheiro.
+14.1.1|O ator seleciona a forma de pagamento "em dinheiro".
+14.1.2|O caso de uso é encerrado.
+**15.1**|O ator seleciona a forma de pagamento em cartão.
+15.1.1|O sistema permite que o ator troque o cartão.
+15.1.2|O ator troca os dados do cartão.
+15.1.3|O sistema valida os dados do cartão.
+15.1.4|O caso de uso é encerrado.
 
+**ID** | **Fluxo Exceção** |  
+---------|------------|
 
 
 ## UC12 - Ver Aviso
@@ -304,7 +368,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 * O caso de uso UC02 - deve ter sido executado.
 
-**Pós-Condições:** Não se aplica.
+**Pós-Condições:** Receber problemas que possam acontecer no sistema e mostrar os avisos do sistema para o ator.
 
 ## **Tabela 14 - Fluxos UC012**
 
