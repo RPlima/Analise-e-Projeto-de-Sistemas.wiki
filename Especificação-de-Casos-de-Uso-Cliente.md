@@ -291,7 +291,6 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 *Os dados do cartão poderão ser trocados antes de finalizar a compra.
 *O usuário pode usar cupons de descontos que influenciam no preço total da compra.
 
-
 **Ator:** Cliente
 
 **Pré-Condições:** 
