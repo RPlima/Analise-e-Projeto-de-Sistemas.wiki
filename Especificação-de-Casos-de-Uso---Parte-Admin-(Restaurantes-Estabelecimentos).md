@@ -9,7 +9,7 @@
 28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Manter Categoria|Bianca Forbeci.
 29/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Manter Restaurante|Bianca Forbeci.
 31/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Analisar Fatura|Elaine.
-29/10/2018  | 1.3      | Elaboração da especificação de Caso de Uso - Manter Ajuda|Elaine
+29/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Manter Ajuda|Elaine
 29/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Reporta Erro|Elaine
 
 <p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Admin-Restaurantes/Estabelecimentos" e seus respectivos casos de uso.</p>
@@ -44,6 +44,7 @@ Importante | Sem o qual o sistema entra em funcionamento, mas de forma não sati
 Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem ele.   | 
 # Especificação de caso de Uso
 O Caso de uso é uma técnica de especificação que ilustra uma seqüência de ações que o sistema deve realizar para produzir uma resposta para um ator. A seguir faremos a especificação dos casos de uso citados na tabela 01.
+
 ## UC01 - Autenticar Admin
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se autenticar no sistema através de login e senha.
 
@@ -112,7 +113,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software realiza o cadastro, edição e exclusão do produto.
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 04 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -177,7 +178,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **Pós-Condições:** Software lista os comentários dos clientes referentes ao restaurante logado e habilita possibilidade de responder comentário.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 05 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -220,7 +221,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **Pós-Condições:** Software salva a resposta do restaurante referente ao comentário do cliente.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 06 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -504,4 +505,118 @@ O campo logotipo é do tipo .png ou .jpg.
 **7.1**|O sistema não consegue editar no banco de dados a informação.
 7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 7.1.2|O caso de uso é encerrado.
+
+
+
+## UC01 - Reportar Erro 
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
+
+**Regra de Negócio:** Não se aplica.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** Ter o seu erro reportado aos administradores do software.
+
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O Admin escolhe no menu lateral o botão “Reportar Erro”.
+2|O sistema informa na tela o email do VegFood para enviar o erro.
+2|O administrador abre seu email e envia o erro para os Administradores do sistema.
+3|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**2.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+2.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+
+
+## UC01 - Manter Ajuda
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
+
+**Regra de Negócio:** 
+*Terá uma lista de perguntas frequentes.
+*Apresentará o email para contato com o VegFood para caso o Admin deseje enviar outras dúvidas.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** Ter o seu erro reportado aos administradores do software.
+
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O software exibe uma lista de perguntas frequentes.
+2|O administrador seleciona uma das perguntas que tem dúvida.
+2|O administrador abre seu email e envia o erro para os Administradores do sistema.
+3|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**2.1**|O administrador não encontra sua dúvida e encaminha um e-mail para o software.
+2.1.1|O caso de uso se encerra.
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**1.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+1.1.2|O caso de uso se encerra.
+
+
+## UC01 - Analisar Fatura 
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
+
+**Regra de Negócio:** 
+*Terá uma lista de perguntas frequentes.
+*Apresentará o email para contato com o VegFood para caso o Admin deseje enviar outras dúvidas.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** O software apresentar a listagem das faturas de forma resumida.
+
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O software exibe uma lista de pedidos com o valor total de cada um e a forma de pagamento.
+2|O administrador verifica o valor total e a forma de pagamento de cada um.
+2|O administrador abre seu email e envia o erro para os Administradores do sistema.
+3|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**1.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+1.1.2|O caso de uso se encerra.
+
+
+
+
 
