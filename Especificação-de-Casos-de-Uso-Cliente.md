@@ -244,3 +244,20 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **Pós-Condições:** Não se aplica.
 
 ## **Tabela 06 - Fluxos UC04**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema mostra o Acompanhamento de pedido para que o usuário possa acompanha-lo.|
+2|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*1.1*|O sistema mostra o Acompanhamento de pedido para que o usuário possa acompanha-lo.|
+1.1.1|O sistema mostra um botão no menu do usuário que é o Acompanhar o pedido.
+1.1.2|O após o estabelecimento informar que a entrega foi concluída com sucesso, o botão Acompanhar pedido some do menu do usuário.
+1.1.3|O caso de uso é encerrado.
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |Não se aplica.|
+
