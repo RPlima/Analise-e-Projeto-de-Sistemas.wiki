@@ -55,7 +55,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 
-**Pós-Condições:** O cadastro, edição e exclusão do usuário.
+**Pós-Condições:** Após a execução desse caso de uso, o sistema irá  realizar o cadastro, edição e exclusão do usuário.
 
 ## **Tabela 03 - Fluxos UC01**
 
