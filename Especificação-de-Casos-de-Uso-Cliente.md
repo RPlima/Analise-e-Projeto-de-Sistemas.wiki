@@ -27,7 +27,7 @@ UC08 | Ver Histórico Pedido | Importante |
 UC09 | Manter Favorito |  Desejável |  
 UC10 | Manter indicação de loja | Desejável |
 UC11 | Manter avaliação |  Desejável | 
-UC12 | Manter aviso | Desejável | 
+UC12 | Ver aviso | Desejável | 
 
 **Tabela 02 - Prioridades e suas definições**
 
@@ -138,18 +138,18 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.1.2|O ator preenche o campo de email.
 1.1.3|O sistema verifica se é dado digitado no campo é válido e envia os dados, no email do ator, para recuperação da senha.
 1.1.4|O caso de uso é encerrado.
-*1.2*|O ator seleciona a opção logar pelo facebook.
+**1.2**|O ator seleciona a opção logar pelo facebook.
 1.2.1|O sistema redireciona os para o facebook, fazendo a autenticação do ator.
 1.2.2|O sistema loga o usuário aplicativo.
 1.2.3|O caso de uso é encerrado.
-*1.3*|O ator seleciona a opção logar pela conta google.
+**1.3**|O ator seleciona a opção logar pela conta google.
 1.3.1|O sistema redireciona os para o conta google, fazendo a autenticação do ator.
 1.3.2|O sistema loga o usuário aplicativo.
 1.3.3|O caso de uso é encerrado.
-*1.4*|O ator seleciona "Novo aqui? Cadastra-se".
+**1.4**|O ator seleciona "Novo aqui? Cadastra-se".
 1.4.1|O caso de uso UC01-Fluxo Principal é acionado.
 1.4.2|O caso de uso é encerrado. 
-*1.5*|O ator seleciona o check-box "Lembrar-me".
+**1.5**|O ator seleciona o check-box "Lembrar-me".
 1.5.1|O ator preenche os campos de email e senha.
 1.5.2|O sistema valida o email.
 1.5.3|O ator clica no botão de "Login".
@@ -239,7 +239,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O Caso de UC06 - deve ter sido executado.
 * Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
-* Se o usuário for utilizar o aplicativo em versão mobile, o acompanhar pedido só poderá ser realizado após o usuário se logar no sistema.
+* O Caso de uso UC02 - deve ter sido executado.
 
 **Pós-Condições:** Não se aplica.
 
@@ -247,17 +247,81 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
-1|O sistema mostra o Acompanhamento de pedido para que o usuário possa acompanha-lo.|
-2|O caso de uso é encerrado.
+1|O sistema redireciona o ator para o Acompanhar pedido para que o usuário possa acompanha-lo.|
+2|O sistema mostra as informações sobre o pedido e qual o estado da entrega do pedido(se o pedido está em preparo, pronto pra entrega e se está à caminho).
+3|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
-*1.1*|O sistema mostra o Acompanhamento de pedido para que o usuário possa acompanha-lo.|
-1.1.1|O sistema mostra um botão no menu do usuário que é o Acompanhar o pedido.
-1.1.2|O após o estabelecimento informar que a entrega foi concluída com sucesso, o botão Acompanhar pedido some do menu do usuário.
+**1.1**|O sistema redireciona o ator para o Acompanhar pedido para que o usuário possa acompanha-lo.|
+1.1.1|O sistema mostra um botão no menu do usuário que é o Acompanhar pedido.
+1.1.2|O ator clica no botão Acompanhar pedido.
+1.1.3|O sistema mostra as informações sobre o pedido e qual o estado da entrega do pedido(se o pedido está em preparo, pronto pra entrega e se está à caminho).
+1.1.4|O caso de uso é encerrado.
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |O sistema mostra na tela: "Não foi possível acompanhar seu pedido, por favor entra em contato com o estabelecimento em que a compra foi realizada".|
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."
+
+
+## UC05 - Efetuar Compra
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa comprar os produtos disponibilizados pelos estabelecimentos no nosso app.
+
+**Regras de negócio**
+* O campo quantidade do produto é um int, esse campo não receber um valor menor que 0.
+* O 
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O caso de uso UC02 - deve ter sido executado.
+
+**Pós-Condições:** Não se aplica.
+
+## **Tabela 14 - Fluxos UC012**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+
+
+
+
+## UC12 - Ver Aviso
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa receber avisos sobre atualizações do sistema, cupons de descontos e problemas que possam ocorrer com aplicativo, durante alguma adversidade do sistema.
+
+**Regras de negócio**
+* Não se aplica.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O caso de uso UC02 - deve ter sido executado.
+
+**Pós-Condições:** Não se aplica.
+
+## **Tabela 14 - Fluxos UC012**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema mostra na tela principal que houve algumas alterações no aplicativo, adições de cupons de desconto e problemas com o aplicativo que inviabiliza sua utilização.|
+2|O sistema sinaliza no menu o "Ver aviso", colocando uma bolinha no ícone.
+3|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**1.2**|O ator seleciona a opção "Ver aviso".|
+1.1.1|O sistema mostra o aviso que foi criado pelo ADM do app.
+1.1.2|O sistema tira a sinalização do "Ver Aviso".
 1.1.3|O caso de uso é encerrado.
 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
-*- |Não se aplica.|
-
+*- |O sistema mostra na tela: "Não foi possível ver o aviso, por favor entra em contato com o estabelecimento em que a compra foi realizada".|
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."
