@@ -282,7 +282,8 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O campo Logradouro é do tipo string que aceita 50 caracteres.
 * O número da residência será do tipo int.
 * O CEP será do tipo string.
-* Se a forma de pagamento for em cartão, haverá os campos Número do cartão, Validade, CVV, Nome do Titular, CPF do Titular.Esses campos serão obrigatórios.
+* Se a forma de pagamento for em cartão, haverá os campos Número do cartão, Validade, CVV, Nome do Titular, CPF do Titular.
+*Os campos do pagamento em cartão serão obrigatórios.
 *O campo número do cartão é do tipo string que tem limite máximo de 16 caracteres.
 *O campo validade é do tipo datetime.
 *O campo CVV é do tipo int e com tamanho limite de 3 dígitos.
