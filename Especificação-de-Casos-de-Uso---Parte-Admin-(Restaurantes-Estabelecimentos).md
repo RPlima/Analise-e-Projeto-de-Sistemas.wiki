@@ -16,7 +16,7 @@ COLOCAR  | 1.2      | Elaboração da especificação de Caso de Uso - Reporta E
 
 **Figura 01 - Diagrama de Casos de Uso - Ator: Admin-Restaurantes/Estabelecimentos**
 
-![casodeuso](https://user-images.githubusercontent.com/36732444/47789146-8cf71700-dcf2-11e8-82a7-86364d64c1fb.png)
+![Caso de Uso Estabelecimento ADM](https://user-images.githubusercontent.com/39016439/47850413-deb3a600-ddb3-11e8-8286-c201dc420f32.png)
 
 
 **Tabela 01 - Identificação e Priorização dos Casos de Uso**
