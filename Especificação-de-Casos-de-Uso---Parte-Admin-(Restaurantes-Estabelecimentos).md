@@ -159,9 +159,147 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **4.2.3**|O ator confirma que deseja excluir, mas ocorre erro na exclusão.
 4.2.3.1|O sistema retorna mensagem de falha na exclusão do produto.
 
+## UC01 - Verificar Avaliação de Cliente
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa visualizar as avaliações e comentários feitos pelo cliente.
+
+**Regra de Negócio:**
+1.	Os campos referentes ao comentário são nome do cliente, data e hora do envio do comentário, número de estrelas atribuídas ao estabelecimento.
+2.	Cada comentário deve ter um botão de responder.
+3.	As estrelas devem estar posicionadas ao lado direito do nome.
+4.	Se possuir foto do cliente deve aparecer ao lado do nome, do contrário irá ter um ícone padrão de usuário.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+*O cliente avaliar o restaurante logado.
+
+**Pós-Condições:** Software lista os comentários dos clientes referentes ao restaurante logado e habilita possibilidade de responder comentário.
 
 
+## **Tabela 03 - Fluxos UC01**
 
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema realiza busca no banco de dados dos últimos comentários referente ao restaurante logado.
+2|O sistema apresenta os últimos comentários na página inicial.
+3|O Admin visualiza os últimos comentários e avaliação de estrelas referente ao restaurante.
+4|O caso de uso é encerrado.
+
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**2.1**|O Admin escolhe clicar no botão “Avaliações” no menu lateral ou na seta para mostrar mais na home.
+2.1.1|O sistema retorna todos os comentários dos clientes referentes ao restaurante logado.
+3.1.2|O caso de uso é encerrado.
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**2.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+2.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+2.1.2|O caso de uso é encerrado.
+**2.1.1**|O ator escolhe ver todos os comentários, mas ocorre falha de conexão com o banco de dados.
+2.1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+2.1.1.2|O caso de uso é encerrado.
+
+## UC01 - Verificar Avaliação de Cliente - Responder Comentário
+
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa responder as avaliações feitas pelo cliente.
+
+**Regra de Negócio:**
+1.O campo comentário do Admin sobre a avaliação terá no mínimo 6 e no máximo 100 caracteres.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+*O cliente avaliar o restaurante logado.
+
+**Pós-Condições:** Software salva a resposta do restaurante referente ao comentário do cliente.
+
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema mostra a lista de comentários na home.
+2|O Admin clica no botão “responder”.
+3|O sistema retorna o comentário referente ao clicado com todas as informações e campo para o restaurante responder.
+4|O Admin escreve a resposta do comentário no campo e clica em enviar.
+5|O sistema salva a resposta do comentário.
+6|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**1.1**|O ator escolhe ver todas as avaliações clicando no menu lateral “Avaliações”.
+1.1.1|O sistema abre tela com todas as avaliações feitas pelos clientes.
+1.1.2|O caso de uso é encerrado.
+**4.1**|O ator não escreve um comentário sobre a avaliação, clicando em retornar.
+4.1.1 | O sistema retorna a tela anterior.
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**1.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+1.1.2|O caso de uso é encerrado.
+**5.1**|Ocorre falha ao salvar o comentário no banco de dados ou na conexão.
+5.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+5.1.2|O caso de uso é encerrado.
+**1.1.1.1**|O ator escolhe ver todos os comentários, mas ocorre falha de conexão com o banco de dados.
+1.1.1.2|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+1.1.1.2|O caso de uso é encerrado.
+
+
+## UC01 - Verificar Status Pedido
+
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa visualizar os pedidos efetuados pelo restaurante/estabelecimento logado.
+
+**Regra de Negócio:**
+1.O campo comentário do Admin sobre a avaliação terá no mínimo 6 e no máximo 100 caracteres.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*O ator estar autenticado no sistema.
+*O cliente do restaurante ter efetuado ao menos um pedido.
+
+**Pós-Condições:** Software demonstra os pedidos efetuados pelo restaurante logado.
+
+## **Tabela 03 - Fluxos UC01**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema inicializa sua home realizando uma busca no banco de dados dos últimos pedidos correspondentes ao restaurante logado.
+2|O sistema mostra os últimos pedidos efetuado pelos clientes no restaurante logado.
+3|O ator visualiza os últimos pedidos e seus status.
+4|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**2.1**|O ator vai no campo “busque por pedido” e digita o pedido que deseja.
+2.1.1|O ator clica no botão de busca.
+2.1.2|O sistema procura alguma correspondência com o campo que foi digitado.
+2.1.3|O sistema retorna a busca na tela principal.
+2.1.4|O caso de uso de buscar pedido é encerrado
+**3.1**|O ator escolhe ver todos os pedidos clicando no botão “Pedidos” no menu lateral.
+3.1.1 | O sistema busca no banco de dados todos os pedidos realizados referentes ao restaurante/estabelecimento logado.
+3.1.2 | O sistema mostra na tela todos os pedidos efetuados no restaurante logado.
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**2.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+2.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados na área destinada para pedidos.
+2.1.2|O caso de uso é encerrado.
+**2.1.3.1**|Ocorre falha ao buscar o pedido no banco de dados.
+2.1.3.2|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+2.1.3.3|O caso de uso é encerrado.
+**3.1.2.1**|Ocorre falha ao buscar o pedido no banco de dados.
+3.1.2.2|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+3.1.2.3|O caso de uso é encerrado.
 
 ## UC01 - Manter Categoria
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se realizar o cadastro, busca, edição e exclusão de uma categoria.
