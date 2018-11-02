@@ -300,7 +300,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 * O caso de uso UC02 - deve ter sido executado.
 
-**Pós-Condições:** Não se aplica.
+**Pós-Condições:** Executar o UC06.
 
 ## **Tabela 14 - Fluxos UC012**
 
@@ -352,6 +352,20 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
+*-|A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+*-|Caso haja um erro inesperado, o sistema irá informar:" Houveram problemas na sua compra. Por favor, tente novamente".
+**11.1**|O ator adiciona o endereço de entrega.
+11.1.1|O sistema verifica que os dados do endereço digitados pelo ator são inválidos.
+11.1.2|O sistema alerta os campos que foram preenchidos incorretamente, mostrando a mensagem:"Dados inválidos. Por favor, insira-os novamente.
+11.1.3|O caso de uso é encerrado.
+**17.1**|O ator preenche os dados do cartão.
+17.1.1|O sistema verifica que os dados são inválidos ou não foram preenchidos.
+17.1.2|O sistema alerta os campos que foram preenchidos incorretamente, mostrando a mensagem:"Dados inválidos. Por favor, insira-os novamente.
+17.1.3|O caso de uso é encerrado.
+**20.1**|Se o ator selecionou a forma de pagamento em cartão e não preencheu, o sistema impedirá que o ator finalize a compra. Assim sendo, isso resultará em uma mensagem de erro, que é:"Por favor, insira os dados do cartão corretamente ou troque a forma de pagamento para em dinheiro."
+20.1.1|O caso de uso é encerrado.
+**20.2**|Se o ator não adicionou um endereço, o sistema impedirá que o ator finalize a compra. Assim sendo, isso resultará em uma mensagem de erro, que é:"Por favor, insira um endereço válido para poder finalizar a compra."
+20.2.1|O caso de uso é encerrado.
 
 
 ## UC12 - Ver Aviso
