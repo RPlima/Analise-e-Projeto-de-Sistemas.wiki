@@ -300,9 +300,9 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 * O caso de uso UC02 - deve ter sido executado.
 
-**Pós-Condições:** Executar o UC06.
+**Pós-Condições:** Executar o caso de uso UC06.
 
-## **Tabela 14 - Fluxos UC012**
+## **Tabela 07 - Fluxos UC05**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -317,8 +317,6 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 9|O sistema permite que o ator adicione um endereço de entrega.
 10|O ator seleciona a opção adicionar/alterar endereço de entrega.
 11|O ator adiciona o endereço de entrega.
-12|O ator adiciona um cupom de desconto ou não na compra.
-13|O sistema verifica se pode adicionar este cupom a compra.
 14|O sistema permite que o ator selecione um dos tipos de pagamento, cartão ou em dinheiro.
 15|O ator seleciona a forma de pagamento em cartão.
 16|O sistema mostra os campos que o usuário precisa preencher para adicionar um cartão.
@@ -367,6 +365,85 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **20.2**|Se o ator não adicionou um endereço, o sistema impedirá que o ator finalize a compra. Assim sendo, isso resultará em uma mensagem de erro, que é:"Por favor, insira um endereço válido para poder finalizar a compra."
 20.2.1|O caso de uso é encerrado.
 
+## UC06 Realizar Pagamento - 
+**Descrição:** A finalidade desse caso de uso, na versão web ou *mobile, é finalizar a compra feita pelo usuário no UC05.
+
+**Regras de negócio**
+* Os dados do cartão que o usuário cadastrou, serão enviados para o banco para que ele possa confirmar a transação.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+* O caso de uso UC05 - deve ter sido executado.
+
+**Pós-Condições:** Finalizar a compra feita pelo ator e iniciar o caso de UC04.
+
+## **Tabela 08 - Fluxos UC06**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema envia os dados do cartão para o banco e assim finalizar a transação.
+2|O banco envia uma informação, para o nosso sistema, que foi possível realizar a compra.
+3|O sistema envia os dados (endereço, quantidade, preço total e tipo de pagamento) para o estabelecimento aonde o ator realizou a compra.
+4|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-|Não se aplica.|
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**1.1** |O sistema envia os dados do cartão para o banco e assim finalizar a transação.
+1.1|O banco envia uma informação, para o nosso sistema, que não foi possível realizar a compra.
+1.2|O sistema mostra na tela: "Não foi possível finalizar sua compra. Por favor, tente novamente para finalizar a compra".|
+1.3|O caso de uso UC04 não é iniciado.
+1.4|O sistema retorna o ator para o menu inicial.
+1.5|O caso de uso é encerrado.
+
+## UC07 Usar Cupom - 
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa adicionar cupons de descontos na compra dos produtos no app.
+
+**Regras de negócio**
+* Os Cupons serão descontos que diminuem o valor total da compra e/ou tornam o frete grátis.
+* Os Cupons serão cadastrados pelos adms do VegFood.
+* Os Cupons de data de Validade, e por isso, podem expirar.
+* Os atores podem retirar ou adicionar um cupom na compra portanto, os cupons não se acumulam em uma compra.
+* Após o uso do cupom, ele irá expirar.
+
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+* O caso de uso UC05 - deve estar em execução.
+
+**Pós-Condições:** Adicionar um cupom na venda, diminuindo seu custo, e expirar após seu uso.
+
+## **Tabela 09 - Fluxos UC07**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+12|O ator adiciona um cupom de desconto na compra.|
+13|O sistema verifica se pode adicionar este cupom a compra.
+14|O sistema aplica o desconto do cupom no valor total da compra.
+15|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**12.1**|O ator adiciona um cupom de desconto na compra.|
+12.1.1|O ator altera o cupom por outro cupom do seu desejo.
+12.1.2|O sistema altera o desconto do antigo cupom pelo novo, alterando o valor total da compra.
+12.1.3|O caso de uso é encerrado.
+**12.2**|O ator adiciona um cupom de desconto na compra.
+12.2.1|O ator decide retirar o cupom de desconto, que foi adicionado na compra.
+12.2.2|O sistema retira o desconto no valor total da compra.
+12.2.3|O caso de uso é encerrado.
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**12.1.1**|O ator adiciona um cupom de desconto na compra.|
+12.1.1.1|Se a compra não atender os requisitos do cupom, o sistema irá mostrar uma informação de erro: "Não foi possível adicionar alterar esse cupom na sua compra."
+12.1.1.2|O sistema não irá adicionar o desconto do cupom no valor total.
+12.1.1.3|O caso de uso é encerrado.
 
 ## UC12 - Ver Aviso
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa receber avisos sobre atualizações do sistema, cupons de descontos e problemas que possam ocorrer com aplicativo, durante alguma adversidade do sistema.
@@ -401,5 +478,4 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
-*- |O sistema mostra na tela: "Não foi possível ver o aviso, por favor entra em contato com o estabelecimento em que a compra foi realizada".|
 *- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."
