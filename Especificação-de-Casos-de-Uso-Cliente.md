@@ -365,7 +365,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 **20.2**|Se o ator não adicionou um endereço, o sistema impedirá que o ator finalize a compra. Assim sendo, isso resultará em uma mensagem de erro, que é:"Por favor, insira um endereço válido para poder finalizar a compra."
 20.2.1|O caso de uso é encerrado.
 
-## UC06 Realizar Pagamento - 
+## UC06 - Realizar Pagamento  
 **Descrição:** A finalidade desse caso de uso, na versão web ou *mobile, é finalizar a compra feita pelo usuário no UC05.
 
 **Regras de negócio**
@@ -400,7 +400,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.4|O sistema retorna o ator para o menu inicial.
 1.5|O caso de uso é encerrado.
 
-## UC07 Usar Cupom - 
+## UC07 - Usar Cupom  
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa adicionar cupons de descontos na compra dos produtos no app.
 
 **Regras de negócio**
@@ -445,6 +445,151 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 12.1.1.2|O sistema não irá adicionar o desconto do cupom no valor total.
 12.1.1.3|O caso de uso é encerrado.
 
+## UC08 - Ver Histórico Pedido
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa ver os pedidos que ele já realizou e efetuar uma compra desses mesmos pedidos.
+
+**Regras de negócio**
+* O sistema irá guardar o pedido completo e o usuário poderá trocar os itens do pedido se ele desejar.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O caso de uso UC02 - deve ter sido executado.
+* O caso de uso UC06 - deve ter sido executado pelo menos uma vez.
+
+**Pós-Condições:** Refazer uma compra com os pedidos que o usuário fez em compras anteriores.
+
+## **Tabela 10 - Fluxos UC08**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator seleciona a opção "Ver Histórico de Pedido".
+2|O sistema mostra o carrinho da compra que ele fez anteriormente.
+3|O caso de uso UC06 é executado.
+4|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**1.1**|O ator seleciona a opção "Ver Histórico de Pedido".
+1.1.1|O sistema mostra o carrinho da compra que ele fez anteriormente.
+1.1.2|O ator opta por excluir um dos pedidos guardados em seu histórico.
+1.1.3|O sistema verifica qual é o pedido (carrinho) e o exclui.
+1.1.4|O caso de uso é encerrado.
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."|
+
+
+## UC09 - Manter Favorito
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa favoritar um estabelecimento colocando em uma aba destinada aos favoritos, para que o cliente tenha a facilidade de encontrar estabelecimentos de sua preferência.
+
+**Regras de negócio**
+* O sistema irá guardar estabelecimentos que foram selecionados pelo cliente, portanto os estabelecimento que forem guardados ficaram em uma aba distinta do aplicativo.
+* Será possível adicionar e remover esse estabelecimentos da aba.
+* A opção favoritar será uma estrela.
+* A estrela ficará preenchida quando o estabelecimento estiver favoritado e quando estiver vazia, o restaurante não estará nos favoritos do cliente.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O caso de uso UC02 - deve ter sido executado.
+
+**Pós-Condições:** Criar estabelecimentos favoritos para o cliente.
+
+## **Tabela 11 - Fluxos UC09**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator seleciona um restaurante no aplicativo.
+2|O sistema mostra os dados do estabelecimento.
+3|O ator decide selecionar a opção favoritar. 
+4|O sistema adiciona o estabelecimento nos favoritos e na aba dos favoritos.
+5|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**4.1**|O sistema adiciona o estabelecimento nos favoritos e na aba dos favoritos.|
+4.1.1|O ator seleciona a aba "Favoritos", do menu.
+4.1.2|O sistema mostra os estabelecimentos favoritados pelo cliente.
+4.1.3|O ator desmarca a estrela do estabelecimento.
+4.1.4|O sistema retira o estabelecimento do menu "Favoritos" do cliente.
+4.1.5|O caso de uso é encerrado.
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."|
+
+
+## UC10 - Manter indicação de loja
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa indicar uma loja para se adicionada no aplicativo.
+
+**Regras de negócio**
+* Os campos: Nome do estabelecimento, Logradouro, número, CEP e motivo. Serão obrigatórios.
+* O campo Nome do estabelecimento terá um limite de 50 caracteres e será um campo do tipo string..
+* O campo Logradouro terá um limite de 50 caracteres e será um campo do tipo string.
+* O campo número será do tipo int.
+* O campo CEP será do tipo string com limite de 10 caracteres.
+* O campo motivo será do tipo string e terá um limite de 150 caracteres.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O caso de uso UC02 - deve ter sido executado.
+
+**Pós-Condições:** Receber dados de novos possíveis parceiros para entrar no aplicativo.
+
+## **Tabela 12 - Fluxos UC11**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator seleciona a opção "Indicar uma Loja".
+2|O sistema mostra o formulário de preenchimento para a indicação.
+3|O ator preenche os dados corretamente.
+4|O sistema valida os dados preenchidos.
+5|O ator seleciona a opção concluir.
+6|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+1|Não se aplica.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."|
+**1.1**|O ator seleciona a opção "Indicar uma Loja".
+1.1.1|O ator deixa de preencher um campo obrigatório.
+1.1.2|O sistema informa que é necessário preencher os campos, para que possa ser possível concluir a operação.
+1.1.3|O caso de Uso é encerrado.
+**1.2**|O ator seleciona a opção "Indicar uma Loja".
+1.2.1|O ator tenta preencher superando o limite máximo de caracteres do campo.
+1.2.2|O sistema informa o limite máximo do campo.
+1.2.3|O caso de uso é encerrado.
+**1.3**|O ator seleciona a opção "Indicar uma Loja".
+1.3.1|O ator preenche o campo logradouro com dados que não batem, com nenhum logradouro existente.
+1.3.2|O sistema informa que esse logradouro não existe.
+1.3.3|O caso de uso é encerrado.
+**1.4**|O ator seleciona a opção "Indicar uma Loja".
+1.4.1|O ator preenche o campo CEP com dados inválidos.
+1.4.2|O sistema informa para que o ator preencha com um CEP válido.
+1.4.3|O caso de uso é encerrado.
+**1.5**|O ator seleciona a opção "Indicar uma Loja".
+1.5.1|O ator preenche o número do endereço com dados inválidos.
+1.5.2|O sistema informa que é necessário preencher o campo número com dados válidos.
+1.5.3|O caso de uso é encerrado.
+
+
 ## UC12 - Ver Aviso
 **Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa receber avisos sobre atualizações do sistema, cupons de descontos e problemas que possam ocorrer com aplicativo, durante alguma adversidade do sistema.
 
@@ -478,4 +623,4 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **ID** | **Fluxo Exceção** |  
 ---------|------------|
-*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."|
