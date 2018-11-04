@@ -549,7 +549,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 **Pós-Condições:** Receber dados de novos possíveis parceiros para entrar no aplicativo.
 
-## **Tabela 12 - Fluxos UC11**
+## **Tabela 12 - Fluxos UC10**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -588,6 +588,62 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 1.5.1|O ator preenche o número do endereço com dados inválidos.
 1.5.2|O sistema informa que é necessário preencher o campo número com dados válidos.
 1.5.3|O caso de uso é encerrado.
+
+
+## UC11 - Manter Avaliação
+**Descrição:** A finalidade é permitir que o cliente ao utilizar o sistema ,na versão web ou *mobile, possa avaliar um estabelecimento em que ele realizou uma compra.
+
+**Regras de negócio**
+* A avaliação será feita com estrelas que vão de 1 a 5.
+* O campo comentário não é obrigatório mas possui limite de 250 caracteres.
+* A cada compra nova, mesmo sendo no mesmo estabelecimento e com os mesmos itens, o cliente poderá realizar uma nova avaliação.
+
+**Ator:** Cliente
+
+**Pré-Condições:** 
+
+* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
+* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* O caso de uso UC02 - deve ter sido executado.
+* O caso de uso UC06 - deve ter sido executado pelo menos uma vez.
+
+**Pós-Condições:** Receber dados da qualidade do serviço prestados, pelos estabelecimentos no aplicativo.
+
+## **Tabela 13 - Fluxos UC11**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O sistema após uma compra, disponibiliza para que o usuário avalie o estabelecimento clicando em um botão "Avaliar Estabelecimento".
+2|O sistema mostra as 5 estrelas e o campo de comentário.
+3|O ator preenche os dados.
+5|O ator seleciona a opção concluir.
+6|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+**1.1**|O sistema após uma compra, disponibiliza para que o usuário avalie o estabelecimento clicando em um botão "Avaliar Estabelecimento".
+1.1.2|O sistema mostra as 5 estrelas e o campo de comentário.
+1.1.3|O ator preenche somente as estrelas que ele deseja.
+1.1.4|O ator seleciona a opção concluir.
+1.1.5|O caso de uso é encerrado.
+
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+*- |O sistema mostra na tela:"Por gentileza, entre em contato com a equipe do VegFood para que esse erro seja corrigido."|
+**1.1.2.1**|O sistema mostra as 5 estrelas e o campo de comentário.
+1.1.2.1.1|O ator não preenche nenhuma estrela.
+1.1.2.1.2|O sistema informa que ele dever pelo menos preencher uma estrela.
+1.1.2.1.3|O ator preenche corretamente os dados.
+1.1.2.1.4|O ator seleciona a opção concluir.
+1.1.2.1.5|O caso de uso é encerrado.
+**1.1.2.2**|O sistema mostra as 5 estrelas e o campo de comentário.
+1.1.2.2.1|O ator supera o limite máximo de caracteres do campo comentário.
+1.1.2.2.2|O sistema informa que o campo tem limite máximo de 250 caracteres.
+1.1.2.2.3|O ator preenche os dados de forma correta.
+1.1.2.2.4|O ator seleciona a opção concluir.
+1.1.2.2.5|O caso de uso é encerrado.
 
 
 ## UC12 - Ver Aviso
