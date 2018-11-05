@@ -43,10 +43,9 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 **Ator:** Admin VegFood
 
 **Pré-Condições:** 
-* Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
 * O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
 
-**Pós-Condições:** Após a execução desse caso de uso, o sistema irá  realizar o cadastro, edição e exclusão do usuário.
+**Pós-Condições:** Após a execução desse caso de uso, o sistema irá  realizar o cadastro, edição e exclusão do Admin dos Estabelecimentos.
 
 ## **Tabela 03 - Fluxos UC01**
 
