@@ -24,20 +24,23 @@ UC03 | Buscar Cupom| Desejável|
 **Priorização** | **Descrição**
 ---------|------------| 
 Essencial | Sem o qual o sistema não entra em funcionamento.  | 
-Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem ele.   | 
+Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem ele.| 
 
 ## UC01 - Manter Admin
-**Descrição:** O objetivo é permitir que o cliente ao utilizar o sistema na versão web ou mobile possa realizar seu cadastro, editar seus dados e excluir seu perfil.
+**Descrição:** O objetivo é permitir que o admin ao utilizar o sistema, na versão web, possa realizar o cadastro dos admins dos estabelecimentos, edição dos dados e exclusão do perfil desses admins.
 
 **Regras de negócio**
 * O campo nome tem o preenchimento obrigatório e deve ter no mínimo 2 caracteres e no máximo 50 caracteres
 * O campo e-mail tem o preenchimento obrigatório e deve ter formato válido como no exemplo: email@exemplo.com.
 * O campo senha tem o preenchimento obrigatório e deve ter no mínimo 6 caracteres e no máximo 10, aceitando caracteres especiais, letras e números.
 * O campo confirmação de senha tem o preenchimento obrigatório e seu preenchimento deve ser idêntico ao do campo senha.
-* O campo telefone tem o preenchimento obrigatório 
+* O campo telefone tem o preenchimento obrigatório.
 * O campo endereço tem o preenchimento obrigatório e deve ter no  máximo 90 caracteres.
+* O campo tipo do estabelecimento tem o preenchimento obrigatório.
+* O campo CNPJ tem o preenchimento obrigatório.
+* O campo Nome do Estabelecimento tem o seu preenchimento obrigatório.
 
-**Ator:** Cliente
+**Ator:** Admin VegFood
 
 **Pré-Condições:** 
 * Se o usuário for utilizar a versão mobile, o aplicativo deve estar devidamente instalado em seu aparelho.
@@ -49,33 +52,35 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
-1|O ator seleciona a opção de cadastrar.|
-2|A aplicação mostra o formulário de cadastro de usuário.
-3|O ator preenche os campos de cadastro.
-4|O usuário aperta no botão "confirmar" para enviar seus dados.
-5|O sistema verifica os dados digitados.
-6|O sistema guarda os dados do usuário.
-7|O ator é redirecionado para página inicial e o sistema retorna mensagem de sucesso de cadastro.
-8|O caso de uso é encerrado.
+1|O ator seleciona a opção de Admins no VegFood.|
+2|A aplicação mostra a aba de edição dos admins presentes no VegFood (Os admins que administram seus estabelecimentos).
+3|O ator seleciona a opção Cadastrar um Novo Admin.
+4|A aplicação mostra o formulário de cadastro de Admin.
+5|O ator preenche os campos de cadastro.
+6|O ator aperta no botão "confirmar" para enviar seus dados.
+7|O sistema verifica os dados digitados.
+8|O sistema guarda os dados do novo Admin.
+9|O ator é redirecionado para página inicial e o sistema retorna mensagem de sucesso de cadastro.
+10|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
 *-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**1.1**	|O ator seleciona a opção logar, execução do UC02 - Fluxo Principal|
-1.1.1	|O ator seleciona a opção editar.|
-1.1.2	|O ator edita as informações.|
-1.1.3	|O usuário aperta no botão "confirmar" para enviar os dados editados.|
-1.1.4	|O sistema verifica os dados digitados.|
-1.1.5	|A aplicação salva as alterações de edição.|
-1.1.6	|O sistema mostra uma mensagem de confirmação de edição.|
-1.1.7	|O caso de uso é encerrado.|
-**1.2**	|O ator seleciona a opção logar, execução do UC02 - Fluxo Principal|
-1.2.1	|O ator seleciona a opção excluir perfil.|
-1.2.2	|O aplicação mostra o formulário de motivo de exclusão.|
-1.2.3	|O sistema verifica se o campo foi preenchido.|
-1.2.4	|O sistema guarda os dados referente ao motivo de exclusão.|
-1.2.5	|O cadastro é excluído.|
-1.2.6	|O caso de uso é encerrado.|
+**2.1**	|A aplicação mostra a aba de edição dos admins presentes no VegFood (Os admins que administram seus estabelecimentos).|
+2.1.1	|O ator seleciona a opção editar.|
+2.1.2	|O ator edita as informações.|
+2.1.3	|O ator aperta no botão "confirmar" para enviar os dados editados.|
+2.1.4	|O sistema verifica os dados digitados.|
+2.1.5	|A aplicação salva as alterações de edição.|
+2.1.6	|O sistema mostra uma mensagem de confirmação de edição.|
+2.1.7	|O caso de uso é encerrado.|
+**2.2**	|A aplicação mostra a aba de edição dos admins presentes no VegFood (Os admins que administram seus estabelecimentos).
+2.2.1	|O ator seleciona a opção excluir perfil.|
+2.2.2	|O aplicação mostra o formulário de motivo de exclusão.|
+2.2.3	|O sistema verifica se o campo foi preenchido.|
+2.2.4	|O sistema guarda os dados referente ao motivo de exclusão.|
+2.2.5	|O cadastro é excluído.|
+2.2.6	|O caso de uso é encerrado.|
 
 **ID** | **Fluxo de Exceção** |  
 ---------|------------|
