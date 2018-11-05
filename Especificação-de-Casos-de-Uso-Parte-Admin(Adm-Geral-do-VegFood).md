@@ -43,7 +43,7 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 **Ator:** Admin VegFood
 
 **Pré-Condições:** 
-* O aparelho/dispositivo deve estar conectado a internet (Móvel / Wi-Fi).
+* Não se Aplica
 
 **Pós-Condições:** Após a execução desse caso de uso, o sistema irá  realizar o cadastro, edição e exclusão do Admin dos Estabelecimentos.
 
@@ -64,8 +64,8 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
-*-	|"A qualquer momento o Usuário seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-**2.1**	|A aplicação mostra a aba de edição dos admins presentes no VegFood (Os admins que administram seus estabelecimentos).|
+*-	|"A qualquer momento o Admin seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+**2.1**	|A aplicação mostra a aba de edição dos Admins presentes no VegFood (Os admins que administram seus estabelecimentos).|
 2.1.1	|O ator seleciona a opção editar.|
 2.1.2	|O ator edita as informações.|
 2.1.3	|O ator aperta no botão "confirmar" para enviar os dados editados.|
@@ -90,4 +90,40 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 **5.1**|O ator preenche incorretamente os campos de cadastros.
 5.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
 5.1.2|O caso de uso é encerrado.
+
+## UC02 - Manter Avisos.
+**Descrição:** Esse caso de uso possui o objetivo de permitir que o Admin do VegFood cadastre os Avisos no Sistema.
+
+**Regras de negócio**
+* O Campo mensagem é obrigatório.
+* O Campo tempo da mensagem é obrigatório.
+
+**Ator(es):** Admin VegFood
+
+**Pré-Condições:** 
+
+* Não se Aplica.
+
+**Pós-Condições:** Avisar os usuários do aplicativo sobre as atualizações e alguns problemas decorrentes com o app.
+
+## **Tabela 04 - Fluxos UC02**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator seleciona a opção Enviar Aviso.
+2|O sistema mostra o formulário para envio do Aviso.
+3|O ator preenche os campos.
+4|O sistema verifica os dados e envia eles para todos os usuários.
+5|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-|"A qualquer momento o Admin seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|O ator preenche incorretamente os campos de cadastros.
+3.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
+3.1.2|O caso de uso é encerrado.
 
