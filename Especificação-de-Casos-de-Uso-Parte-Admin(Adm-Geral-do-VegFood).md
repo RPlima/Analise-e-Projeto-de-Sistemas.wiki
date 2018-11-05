@@ -87,7 +87,7 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 1.2.1.1.1|O sistema não consegue excluir as os dados cadastras do ator no sistema.
 1.2.1.1.2|O sistema alerta o usuário que não foi possível deletar seus dados e pede para: "aguardar uns minutos e tentar novamente".
 1.2.1.1.3|O caso de uso é encerrado.
-**4.1**|O ator preenche incorretamente os campos de cadastros.
-4.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
-4.1.2|O caso de uso é encerrado.
+**5.1**|O ator preenche incorretamente os campos de cadastros.
+5.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
+5.1.2|O caso de uso é encerrado.
 
