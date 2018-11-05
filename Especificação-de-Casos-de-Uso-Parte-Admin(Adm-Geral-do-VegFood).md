@@ -127,3 +127,39 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 3.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
 3.1.2|O caso de uso é encerrado.
 
+## UC03 - Manter Cupons.
+**Descrição:** Esse caso de uso possui o objetivo de permitir que o Admin do VegFood envie os Cupons de desconto para os usuários do VegFood.
+
+**Regras de negócio**
+* O Campo desconto é obrigatório.
+* O Campo tempo do desconto é obrigatório.
+* O Campo descrição do desconto é obrigatório.
+
+**Ator(es):** Admin VegFood
+
+**Pré-Condições:** 
+
+* Não se Aplica.
+
+**Pós-Condições:** O envio de cupons para os usuários presentes no aplicativo. .
+
+## **Tabela 05 - Fluxos UC03**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O ator seleciona a opção Enviar Cupon.
+2|O sistema mostra o formulário para envio do Cupon.
+3|O ator preenche os campos.
+4|O sistema verifica os dados e envia eles para todos os usuários.
+5|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-|"A qualquer momento o Admin seleciona cancelar, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|O ator preenche incorretamente os campos de cadastros.
+3.1.1|O sistema verifica os dados dos campos e retorna o alerta de preenchimento incorreto ou a falta de preenchimento dos campos obrigatórios.
+3.1.2|O caso de uso é encerrado.
