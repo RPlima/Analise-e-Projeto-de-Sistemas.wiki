@@ -2,7 +2,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 25/10/2018 | 1.0      | Elaboração dos diagramas de Caso de Uso |  Bianca Forbeci, Estefani Fujimoto, Raphael Lima. 
-04/10/2018 | 1.1      | Elaboração da especificação de Caso de Uso - Manter Admin|Raphael Lima.
+04/10/2018 | 1.1      | Elaboração da especificação de Caso de Uso - Manter Admin, Manter Aviso e Manter Cupom|Raphael Lima.
 
 <p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Cliente" e seus respectivos casos de uso.</p>
 
@@ -16,8 +16,8 @@
 **Identificador** | **Caso de Uso** |  **Prioridade** | 
 ---------|------------|------------|
 UC01 | Manter Admin| Essencial |
-UC02 | Autenticar Aviso| Desejável  | 
-UC03 | Buscar Cupom| Desejável| 
+UC02 | Manter Aviso| Desejável  | 
+UC03 | Manter Cupom| Desejável| 
 
 **Tabela 02 - Prioridades e suas definições**
 
