@@ -7,9 +7,12 @@
 02/10/2018 | 1.0      | Inicio do Projeto |  Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
 02/10/2018 | 1.1      | Definição da Justificativa, Concorrentes e a Pesquisa de Mercado | Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
 03/10/2018 | 1.2      | Estabelecimentos dos Stakeholders| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-09/10/2018 | 1.3      | Definição da Apresentação dos WorkShops e criação dos questionários para os Clientes e Estabelecimentos| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-18/10/2018 | 1.4      | Definição dos Requisitos Funcionais e não Funcionais| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
-29/10/2018 | 1.5 |Elucidação das Técnicas de Levantamentos de Requisitos | Estefani Fujimoto
+06/10/2018 | 1.3      | Elaboração das telas de protótipo| Estefani Fujimoto. 
+09/10/2018 | 1.4      | Elaboração e aplicação do Questionário para  Clientes| Estefani Fujimoto.  
+16/10/2018 | 1.5      | Definição dos Requisitos Funcionais| Bianca Forbeci, Estefani Fujimoto, Raphael Lima. 
+18/10/2018 | 1.6      | Definição dos Requisitos Não Funcionais| Raphael Lima.
+23/10/2018 | 1.7 |Elaboração e aplicação do Questionário para  Clientes|  Elaine Pelizari.
+29/10/2018 | 1.8 |Elucidação das Técnicas de Levantamentos de Requisitos | Estefani Fujimoto.
 
 ## Sumário
  
