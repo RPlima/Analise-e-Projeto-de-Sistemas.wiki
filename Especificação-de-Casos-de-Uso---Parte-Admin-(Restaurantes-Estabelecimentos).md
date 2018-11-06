@@ -95,6 +95,8 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 ## UC01 - Manter Produto
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se realizar o cadastro, busca, edição e exclusão de um produto.
 
+**Tabela 04 - Especificações dos campos**
+
 **Campos** | **Especificações** |  
 ---------|------------|
 Nome|Preenchimento obrigatório - No mínimo 3 e no máximo 300 caracteres.|
@@ -113,7 +115,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software realiza o cadastro, edição e exclusão do produto.
 
-## **Tabela 04 - Fluxos UC01**
+## **Tabela 05 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -178,7 +180,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **Pós-Condições:** Software lista os comentários dos clientes referentes ao restaurante logado e habilita possibilidade de responder comentário.
 
 
-## **Tabela 05 - Fluxos UC01**
+## **Tabela 06 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -221,7 +223,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **Pós-Condições:** Software salva a resposta do restaurante referente ao comentário do cliente.
 
 
-## **Tabela 06 - Fluxos UC01**
+## **Tabela 07 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -269,7 +271,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software demonstra os pedidos efetuados pelo restaurante logado.
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 08 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -316,7 +318,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software realiza o cadastro, edição e exclusão de categoria.
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 09 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -379,7 +381,7 @@ O campo tempo médio de entrega é obrigatório e em formato texto, aceitando no
 **Pós-Condições:** O software realiza a edição referente ao tempo de entrega no restaurante logado.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 10 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -426,7 +428,7 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 **Pós-Condições:** O software realiza a edição referente ao horário de atendimento do restaurante/estabelecimento logado.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 11 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -476,7 +478,7 @@ O campo logotipo é do tipo .png ou .jpg.
 **Pós-Condições:** O software realiza a edição referente a descrição e(ou) logotipo do restaurante/estabelecimento logado.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 12 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -522,7 +524,7 @@ O campo logotipo é do tipo .png ou .jpg.
 **Pós-Condições:** Ter o seu erro reportado aos administradores do software.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 13 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -558,7 +560,7 @@ O campo logotipo é do tipo .png ou .jpg.
 **Pós-Condições:** Ter o seu erro reportado aos administradores do software.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 14 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -597,7 +599,7 @@ O campo logotipo é do tipo .png ou .jpg.
 **Pós-Condições:** O software apresentar a listagem das faturas de forma resumida.
 
 
-## **Tabela 03 - Fluxos UC01**
+## **Tabela 15 - Fluxos UC01**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
