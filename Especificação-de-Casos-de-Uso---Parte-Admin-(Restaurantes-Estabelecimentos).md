@@ -92,7 +92,7 @@ O Caso de uso é uma técnica de especificação que ilustra uma seqüência de 
 
 
 
-## UC01 - Manter Produto
+## UC02 - Manter Produto
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se realizar o cadastro, busca, edição e exclusão de um produto.
 
 **Tabela 04 - Especificações dos campos**
@@ -115,7 +115,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software realiza o cadastro, edição e exclusão do produto.
 
-## **Tabela 05 - Fluxos UC01**
+## **Tabela 05 - Fluxos UC02**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -162,7 +162,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **4.2.3**|O ator confirma que deseja excluir, mas ocorre erro na exclusão.
 4.2.3.1|O sistema retorna mensagem de falha na exclusão do produto.
 
-## UC01 - Verificar Avaliação de Cliente
+## UC03 - Verificar Avaliação de Cliente
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa visualizar as avaliações e comentários feitos pelo cliente.
 
 **Regra de Negócio:**
@@ -180,7 +180,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **Pós-Condições:** Software lista os comentários dos clientes referentes ao restaurante logado e habilita possibilidade de responder comentário.
 
 
-## **Tabela 06 - Fluxos UC01**
+## **Tabela 06 - Fluxos UC03**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -207,7 +207,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 2.1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 2.1.1.2|O caso de uso é encerrado.
 
-## UC01 - Verificar Avaliação de Cliente - Responder Comentário
+## UC03 - Verificar Avaliação de Cliente - Responder Comentário
 
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa responder as avaliações feitas pelo cliente.
 
@@ -223,7 +223,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 **Pós-Condições:** Software salva a resposta do restaurante referente ao comentário do cliente.
 
 
-## **Tabela 07 - Fluxos UC01**
+## **Tabela 07 - Fluxos UC03**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -256,7 +256,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 1.1.1.2|O caso de uso é encerrado.
 
 
-## UC01 - Verificar Status Pedido
+## UC04 - Verificar Status Pedido
 
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa visualizar os pedidos efetuados pelo restaurante/estabelecimento logado.
 
@@ -271,7 +271,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software demonstra os pedidos efetuados pelo restaurante logado.
 
-## **Tabela 08 - Fluxos UC01**
+## **Tabela 08 - Fluxos UC04**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -304,7 +304,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 3.1.2.2|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 3.1.2.3|O caso de uso é encerrado.
 
-## UC01 - Manter Categoria
+## UC05 - Manter Categoria
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa se realizar o cadastro, busca, edição e exclusão de uma categoria.
 
 **Regra de Negócio:**
@@ -318,7 +318,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 
 **Pós-Condições:** Software realiza o cadastro, edição e exclusão de categoria.
 
-## **Tabela 09 - Fluxos UC01**
+## **Tabela 09 - Fluxos UC05**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -366,7 +366,7 @@ Promoção|Preenchimento opcional –  campo de valor percentual de desconto.
 4.2.3.1|O sistema retorna mensagem de falha na exclusão da categoria.
 
 
-## UC01 - Manter Restaurante - Alterar Tempo de Entrega
+## UC09 - Manter Restaurante - Alterar Tempo de Entrega
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa realizar a edição do tempo de entrega.
 
 **Regra de Negócio:**
@@ -381,7 +381,7 @@ O campo tempo médio de entrega é obrigatório e em formato texto, aceitando no
 **Pós-Condições:** O software realiza a edição referente ao tempo de entrega no restaurante logado.
 
 
-## **Tabela 10 - Fluxos UC01**
+## **Tabela 10 - Fluxos UC09**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -428,7 +428,7 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 **Pós-Condições:** O software realiza a edição referente ao horário de atendimento do restaurante/estabelecimento logado.
 
 
-## **Tabela 11 - Fluxos UC01**
+## **Tabela 11 - Fluxos UC09**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -458,59 +458,7 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 7.1.2|O caso de uso é encerrado.
 
-
-
-
-
-## UC01 - Manter Restaurante - Alterar Descrição e Logotipo
-**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa realizar a edição da descrição e(ou) logotipo do restaurante/estabelecimento.
-
-**Regra de Negócio:**
-O campo descrição é obrigatório, possui no mínimo 100 e no máximo 400 caracteres.
-O campo logotipo é do tipo .png ou .jpg.
-
-**Ator:** Admin (Restaurante/Estabelecimento)
-
-**Pré-Condições:** 
-*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
-
-
-**Pós-Condições:** O software realiza a edição referente a descrição e(ou) logotipo do restaurante/estabelecimento logado.
-
-
-## **Tabela 12 - Fluxos UC01**
-
-**ID** | **Fluxo Principal** |  
----------|------------|
-1|O Admin escolhe no menu lateral o botão “Descrição e Logotipo”.
-2|O sistema busca a descrição e logotipo cadastrado referente ao restaurante logado.
-3|O sistema retorna a descrição e logotipo cadastrado.
-4|O ator clica em botão “Alterar a Descrição e Logotipo”.
-5|O sistema habilita para edição o campo correspondente ao retorno do banco de dados da descrição e logotipo do restaurante logado.
-6|O Admin edita o(s) campo(s).
-7|O sistema salva a edição da descrição e logotipo e mostra mensagem de editado com sucesso.
-8|O caso de uso é encerrado.
-
-**ID** | **Fluxo Alternativo** |  
----------|------------|
-*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-
-
-**ID** | **Fluxo Exceção** |  
----------|------------|
-**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
-3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
-3.1.2|O caso de uso é encerrado.
-**6.1**|O ator não preenche algum campo obrigatório.
-6.1.1|O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
-6.1.2|O caso de uso é encerrado.
-**7.1**|O sistema não consegue editar no banco de dados a informação.
-7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
-7.1.2|O caso de uso é encerrado.
-
-
-
-## UC01 - Reportar Erro 
+## UC07 - Reportar Erro 
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
 
 **Regra de Negócio:** Não se aplica.
@@ -524,7 +472,7 @@ O campo logotipo é do tipo .png ou .jpg.
 **Pós-Condições:** Ter o seu erro reportado aos administradores do software.
 
 
-## **Tabela 13 - Fluxos UC01**
+## **Tabela 13 - Fluxos UC08**
 
 **ID** | **Fluxo Principal** |  
 ---------|------------|
@@ -544,7 +492,7 @@ O campo logotipo é do tipo .png ou .jpg.
 2.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 
 
-## UC01 - Manter Ajuda
+## UC07 - Manter Ajuda
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
 
 **Regra de Negócio:** 
@@ -618,7 +566,51 @@ O campo logotipo é do tipo .png ou .jpg.
 1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 1.1.2|O caso de uso se encerra.
 
+## UC09 - Manter Restaurante - Alterar Descrição e Logotipo
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa realizar a edição da descrição e(ou) logotipo do restaurante/estabelecimento.
 
+**Regra de Negócio:**
+O campo descrição é obrigatório, possui no mínimo 100 e no máximo 400 caracteres.
+O campo logotipo é do tipo .png ou .jpg.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** O software realiza a edição referente a descrição e(ou) logotipo do restaurante/estabelecimento logado.
+
+
+## **Tabela 12 - Fluxos UC09**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O Admin escolhe no menu lateral o botão “Descrição e Logotipo”.
+2|O sistema busca a descrição e logotipo cadastrado referente ao restaurante logado.
+3|O sistema retorna a descrição e logotipo cadastrado.
+4|O ator clica em botão “Alterar a Descrição e Logotipo”.
+5|O sistema habilita para edição o campo correspondente ao retorno do banco de dados da descrição e logotipo do restaurante logado.
+6|O Admin edita o(s) campo(s).
+7|O sistema salva a edição da descrição e logotipo e mostra mensagem de editado com sucesso.
+8|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+3.1.2|O caso de uso é encerrado.
+**6.1**|O ator não preenche algum campo obrigatório.
+6.1.1|O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+6.1.2|O caso de uso é encerrado.
+**7.1**|O sistema não consegue editar no banco de dados a informação.
+7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+7.1.2|O caso de uso é encerrado.
 
 
 
