@@ -11,7 +11,7 @@
 09/10/2018 | 1.4      | Elaboração e aplicação do Questionário para  Clientes| Estefani Fujimoto.  
 16/10/2018 | 1.5      | Definição dos Requisitos Funcionais| Bianca Forbeci, Estefani Fujimoto, Raphael Lima. 
 18/10/2018 | 1.6      | Definição dos Requisitos Não Funcionais| Raphael Lima.
-23/10/2018 | 1.7 |Elaboração e aplicação do Questionário para  Clientes|  Elaine Pelizari.
+23/10/2018 | 1.7 |Elaboração e aplicação do Questionário para Restaurantes e Estabelecimentos |  Elaine Pelizari.
 29/10/2018 | 1.8 |Elucidação das Técnicas de Levantamentos de Requisitos | Estefani Fujimoto.
 
 ## Sumário
