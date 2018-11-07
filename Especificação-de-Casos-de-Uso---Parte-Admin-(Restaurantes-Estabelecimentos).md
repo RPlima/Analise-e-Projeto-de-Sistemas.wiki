@@ -553,7 +553,6 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 ---------|------------|
 1|O software exibe uma lista de pedidos com o valor total de cada um e a forma de pagamento.
 2|O administrador verifica o valor total e a forma de pagamento de cada um.
-2|O administrador abre seu email e envia o erro para os Administradores do sistema.
 3|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
