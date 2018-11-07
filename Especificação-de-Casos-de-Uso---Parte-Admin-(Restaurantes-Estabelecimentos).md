@@ -478,8 +478,8 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 ---------|------------|
 1|O Admin escolhe no menu lateral o botão “Reportar Erro”.
 2|O sistema informa na tela o email do VegFood para enviar o erro.
-2|O administrador abre seu email e envia o erro para os Administradores do sistema.
-3|O caso de uso é encerrado.
+3|O administrador abre seu email e envia o erro para os Administradores do sistema.
+4|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
@@ -514,8 +514,8 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 ---------|------------|
 1|O software exibe uma lista de perguntas frequentes.
 2|O administrador seleciona uma das perguntas que tem dúvida.
-2|O administrador abre seu email e envia o erro para os Administradores do sistema.
-3|O caso de uso é encerrado.
+3|O administrador abre seu email e envia o erro para os Administradores do sistema.
+4|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
