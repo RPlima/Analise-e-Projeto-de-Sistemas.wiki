@@ -28,6 +28,9 @@ Tabela 1 - Classe Login
 
 ![tabelalogin2](https://user-images.githubusercontent.com/36732444/48805715-37b19280-ecff-11e8-8072-6cb69cc7db05.PNG)
 
+Tabela 2- Métodos da Classe Login
+
+![tabelalogin1](https://user-images.githubusercontent.com/36732444/48806133-8b70ab80-ed00-11e8-833f-9c00c45d6f71.PNG)
 
 Tabela 3 - Classe Avaliação
 
