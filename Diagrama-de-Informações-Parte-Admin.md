@@ -22,40 +22,46 @@ Página destinada para as tabelas do diagrama de informações.
 7. [Referência Bibliográfica](https://github.com/RPlima/Analise-e-Projeto-de-Sistemas/wiki#7-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 
-# 1. Parte Login
+# 1. Login
 
-Tabela 1 - Classe Login
+**Tabela 1 - Classe Login
 
 ![tabelalogin2](https://user-images.githubusercontent.com/36732444/48805715-37b19280-ecff-11e8-8072-6cb69cc7db05.PNG)
 
-Tabela 2- Métodos da Classe Login
+**Tabela 2- Métodos da Classe Login
 
 ![tabelalogin1](https://user-images.githubusercontent.com/36732444/48806133-8b70ab80-ed00-11e8-833f-9c00c45d6f71.PNG)
 
-Tabela 3 - Classe Avaliação
+# 2. Avaliação
+
+**Tabela 3 - Classe Avaliação
 
 ![tabelaavaliacao1](https://user-images.githubusercontent.com/36732444/48805782-72b3c600-ecff-11e8-9e67-e16c16c3702f.PNG)
 
 
-Tabela 4 - Métodos Classe Avaliação
+**Tabela 4 - Métodos Classe Avaliação
 
 ![tabelaavaliacao2](https://user-images.githubusercontent.com/36732444/48805810-8a8b4a00-ecff-11e8-972a-c8f6b664d246.PNG)
 
-Tabela 5 - Classe Categoria 
+# 3. Categoria
+
+**Tabela 5 - Classe Categoria 
 
 ![tabelacategoria1](https://user-images.githubusercontent.com/36732444/48805904-d9d17a80-ecff-11e8-9abf-c93ac9ee4353.PNG)
 
 
-Tabela 6 - Métodos Classe Categoria 
+**Tabela 6 - Métodos Classe Categoria 
 
 ![tabelacategoria 2](https://user-images.githubusercontent.com/36732444/48805858-af7fbd00-ecff-11e8-9a04-77d6948430c0.PNG)
 
-Tabela 7 - Classe Produto 
+# 4. Produto
+
+**Tabela 7 - Classe Produto 
 
 ![tabelaproduto2](https://user-images.githubusercontent.com/36732444/48805979-12715400-ed00-11e8-8013-f8a34a0b2b8b.PNG)
 
 
-Tabela 8 - Métodos Classe Produto
+**Tabela 8 - Métodos Classe Produto
 
 ![tabelaproduto1](https://user-images.githubusercontent.com/36732444/48806006-22893380-ed00-11e8-8071-3b9726a50460.PNG)
 
