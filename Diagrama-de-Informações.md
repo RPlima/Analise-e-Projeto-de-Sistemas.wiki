@@ -5,7 +5,7 @@ Página destinada para as tabelas do diagrama de informações.
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-20/11/2018 | 1.0      | Colocando as tabelas |  Bianca Forbeci
+20/11/2018 | 1.0      | Colocando as tabelas do sistema da parte do Admin|  Bianca Forbeci
 
 
 ## Sumário
