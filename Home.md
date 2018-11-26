@@ -9,7 +9,7 @@
 03/10/2018 | 1.2      | Estabelecimentos dos Stakeholders| Bianca Forbeci, Estefani Fujimoto, Elaine Pelizari, Raphael Lima. 
 06/10/2018 | 1.3      | Elaboração das telas de protótipo| Estefani Fujimoto. 
 09/10/2018 | 1.4      | Elaboração e aplicação do Questionário para  Clientes| Estefani Fujimoto.  
-16/10/2018 | 1.5      | Definição dos Requisitos Funcionais| Bianca Forbeci, Estefani Fujimoto, Raphael Lima. 
+16/10/2018 | 1.5      | Definição dos Requisitos Funcionais| Bianca Forbeci, Estefani Fujimoto,Elaine Pelizari,Raphael Lima. 
 18/10/2018 | 1.6      | Definição dos Requisitos Não Funcionais| Raphael Lima.
 23/10/2018 | 1.7 |Elaboração e aplicação do Questionário para Restaurantes e Estabelecimentos |  Elaine Pelizari.
 29/10/2018 | 1.8 |Elucidação das Técnicas de Levantamentos de Requisitos | Estefani Fujimoto.
