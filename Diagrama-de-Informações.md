@@ -93,3 +93,14 @@ Página destinada para as tabelas do diagrama de informações.
 * Tabela 14 - Métodos Classe Historico
 
 ![tabelahistorico1](https://user-images.githubusercontent.com/39016439/48988411-86e73100-f10c-11e8-9745-11db10fb2a8f.png)
+
+
+## 8. Endereco
+
+* Tabela 15 - Classe Endereco
+
+![tabelaendereco](https://user-images.githubusercontent.com/39016439/48989138-0c201500-f110-11e8-9e9d-6318220505ac.png)
+
+* Tabela 16 - Métodos Classe Endereco
+
+![tabelaendereco1](https://user-images.githubusercontent.com/39016439/48989179-3b368680-f110-11e8-8070-ac3daaaefd03.png)
