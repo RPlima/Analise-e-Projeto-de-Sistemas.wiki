@@ -112,6 +112,42 @@ Página destinada para as tabelas do diagrama de informações.
 
 ![tabelaindicacaoloja](https://user-images.githubusercontent.com/39016439/48989473-83a27400-f111-11e8-95bb-46edea3858fc.png)
 
-* Tabela - Métodos Classe IndicacaoLoja
+* Tabela - 18 Métodos Classe IndicacaoLoja
 
 ![tabelaindicacaoloja1](https://user-images.githubusercontent.com/39016439/48989512-bc424d80-f111-11e8-9f91-5e223c7f81f6.png)
+
+## 10. Carrinho
+
+* Tabela - 19 Classe Carrinho
+
+![tabelacarrinho](https://user-images.githubusercontent.com/39016439/48991214-2a3e4300-f119-11e8-9234-7d086e4b083b.png)
+
+* Tabela - 20 Métodos Classe Carrinho
+
+![tabelacarrinho1](https://user-images.githubusercontent.com/39016439/48991242-4510b780-f119-11e8-8663-756adaa72607.png)
+
+## 11. ItenCarrinho
+
+* Tabela - 21 Classe ItenCarrinho
+
+![tabelaitencarrinho](https://user-images.githubusercontent.com/39016439/48991277-6d98b180-f119-11e8-9d11-8c84cb389973.png)
+
+## 12. Cartao
+
+* Tabela - 22 Classe Cartão
+
+![tabelacartao](https://user-images.githubusercontent.com/39016439/48991307-98830580-f119-11e8-8e3e-12931e439915.png)
+
+* Tabela - 23 Métodos Classe Cartão
+
+![tabelacartao1](https://user-images.githubusercontent.com/39016439/48991342-b486a700-f119-11e8-83a1-44d4d5accb47.png)
+
+## 13. AcompanhaPedido
+
+* Tabela - 24 Classe AcompanhaPedido
+
+![tabelaacompanhapedido](https://user-images.githubusercontent.com/39016439/48991395-dc760a80-f119-11e8-896f-ce4fc303ffdb.png)
+
+* Tabela - 25 Métodos AcompanhaPedido
+
+![tabelaacompanhapedido1](https://user-images.githubusercontent.com/39016439/48991418-f7487f00-f119-11e8-8baf-9e99724b744f.png)
