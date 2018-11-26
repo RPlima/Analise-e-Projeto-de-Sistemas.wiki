@@ -57,3 +57,15 @@ Página destinada para as tabelas do diagrama de informações.
 
 ![tabelaproduto1](https://user-images.githubusercontent.com/36732444/48806006-22893380-ed00-11e8-8071-3b9726a50460.PNG)
 
+
+# Sistema Cliente (Parte das vendas no aplicativo)
+
+## 1. Cliente
+
+* Tabela 9 - Classe Cliente
+
+![tabelacliente](https://user-images.githubusercontent.com/39016439/48987428-eee64900-f105-11e8-96fb-696b8d086ddb.png)
+
+* Tabela 10 - Métodos Classe Cliente
+
+![tabelacliente1](https://user-images.githubusercontent.com/39016439/48987445-0cb3ae00-f106-11e8-9bd0-cc9bc92c03be.png)
