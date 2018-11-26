@@ -104,3 +104,14 @@ Página destinada para as tabelas do diagrama de informações.
 * Tabela 16 - Métodos Classe Endereco
 
 ![tabelaendereco1](https://user-images.githubusercontent.com/39016439/48989179-3b368680-f110-11e8-8070-ac3daaaefd03.png)
+
+
+## 9. IndicacaoLoja
+
+* Tabela - 17 Classe IndicacaoLoja
+
+![tabelaindicacaoloja](https://user-images.githubusercontent.com/39016439/48989473-83a27400-f111-11e8-95bb-46edea3858fc.png)
+
+* Tabela - Métodos Classe IndicacaoLoja
+
+![tabelaindicacaoloja1](https://user-images.githubusercontent.com/39016439/48989512-bc424d80-f111-11e8-9f91-5e223c7f81f6.png)
