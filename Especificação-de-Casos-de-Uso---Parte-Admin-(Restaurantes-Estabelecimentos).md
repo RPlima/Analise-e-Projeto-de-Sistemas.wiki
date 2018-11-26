@@ -8,9 +8,9 @@
 28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Verificar Status Pedido|Bianca Forbeci.
 28/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Manter Categoria|Bianca Forbeci.
 29/10/2018 | 1.2      | Elaboração da especificação de Caso de Uso - Manter Restaurante|Bianca Forbeci.
-31/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Analisar Fatura|Elaine.
-29/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Manter Ajuda|Elaine
-29/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Reporta Erro|Elaine
+31/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Analisar Fatura|Elaine Pelizari.
+29/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Manter Ajuda|Elaine Pelizari.
+29/10/2018 | 1.3      | Elaboração da especificação de Caso de Uso - Reporta Erro|Elaine Pelizari.
 
 <p>Ao elaborar este documento os autores optaram em dividir os diagramas por ator, sobretudo, devido a extensão do projeto e também com a intensão de facilitar a visualização e entendimento do leitor. A figura a seguir ilustra o caso de uso do ator "Admin-Restaurantes/Estabelecimentos" e seus respectivos casos de uso.</p>
 
