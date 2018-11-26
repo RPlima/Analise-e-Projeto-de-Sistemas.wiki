@@ -5,9 +5,10 @@ Página destinada para as tabelas do diagrama de informações.
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-20/11/2018 | 1.0      | Colocando as tabelas do sistema da parte do Admin|  Bianca Forbeci.
-26/11/2018 | 1.1      | Colocando as tabelas do sistema da parte do Cliente|  Raphael Lima.
-26/11/2018 | 1.2      | Colocando as tabelas do sistema da parte do Admin VegFood|  Raphael Lima.
+20/11/2018 | 1.0      | Incluída as tabelas do sistema da parte do Admin|  Bianca Forbeci.
+26/11/2018 | 1.1      | Incluída as tabelas do sistema da parte do Cliente|  Raphael Lima.
+26/11/2018 | 1.2      | Incluída as tabelas do sistema da parte do Admin VegFood|  Raphael Lima.
+26/11/2018 | 1.3      | Incluída as tabelas finais do sistema da parte Admin VegFood| Elaine Pelizari
 
 ## Sumário
  
@@ -53,11 +54,33 @@ Página destinada para as tabelas do diagrama de informações.
 
 ![tabelaproduto2](https://user-images.githubusercontent.com/36732444/48805979-12715400-ed00-11e8-8013-f8a34a0b2b8b.PNG)
 
-
 * Tabela 8 - Métodos Classe Produto
 
 ![tabelaproduto1](https://user-images.githubusercontent.com/36732444/48806006-22893380-ed00-11e8-8071-3b9726a50460.PNG)
 
+* Tabela 9 - Classe Analisar Fatura
+
+![classeanalisarfatura](https://user-images.githubusercontent.com/43248387/49035682-a463db80-f19c-11e8-9230-5615132bdf65.PNG)
+
+* Tabela 10 - Métodos Classe Analisar Fatura
+
+![metodoanalisarfatura](https://user-images.githubusercontent.com/43248387/49035653-8f874800-f19c-11e8-98ca-0300ece4e58d.PNG)
+
+* Tabela 11 - Classe Manter Ajuda
+
+![classemanterajuda](https://user-images.githubusercontent.com/43248387/49035740-d412e380-f19c-11e8-9a53-486aa181e642.PNG)
+
+* Tabela 12 - Métodos Classe Manter Ajuda
+
+![metodomanterajuda](https://user-images.githubusercontent.com/43248387/49035759-decd7880-f19c-11e8-8350-36febed0d6d8.PNG)
+
+* Tabela 13 - Classe Reportar Erro
+
+![classereportarerro](https://user-images.githubusercontent.com/43248387/49035788-f60c6600-f19c-11e8-9095-2b5ae1244533.PNG)
+
+* Tabela 14 - Método Classe Reportar Erro
+
+![metodoreportarerro](https://user-images.githubusercontent.com/43248387/49035836-1805e880-f19d-11e8-80f3-c461588965db.PNG)
 
 # Sistema Cliente (Parte das vendas no aplicativo)
 
