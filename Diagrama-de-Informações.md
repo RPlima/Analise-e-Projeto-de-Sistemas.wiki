@@ -68,4 +68,5 @@ Página destinada para as tabelas do diagrama de informações.
 
 * Tabela 10 - Métodos Classe Cliente
 
-![tabelacliente1](https://user-images.githubusercontent.com/39016439/48987445-0cb3ae00-f106-11e8-9bd0-cc9bc92c03be.png)
+![tabelacliente1](https://user-images.githubusercontent.com/39016439/48987460-4ab0d200-f106-11e8-97e3-78980245eada.png)
+
