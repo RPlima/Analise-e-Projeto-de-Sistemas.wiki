@@ -60,7 +60,7 @@ Página destinada para as tabelas do diagrama de informações.
 
 # Sistema Cliente (Parte das vendas no aplicativo)
 
-## 1. Cliente
+## 5. Cliente
 
 * Tabela 9 - Classe Cliente
 
@@ -70,6 +70,8 @@ Página destinada para as tabelas do diagrama de informações.
 
 ![tabelacliente1](https://user-images.githubusercontent.com/39016439/48987460-4ab0d200-f106-11e8-97e3-78980245eada.png)
 
+
+## 6. Favorito
 
 * Tabela 11 - Classe Favorito
 
@@ -81,3 +83,13 @@ Página destinada para as tabelas do diagrama de informações.
 ![tabelafavorito1](https://user-images.githubusercontent.com/39016439/48988065-6cac5380-f10a-11e8-9d4a-c4724247bffc.png)
 
 
+## 7. Historico
+
+* Tabela 13 - Classe Historico
+
+![tabelahistorico](https://user-images.githubusercontent.com/39016439/48988346-2e179880-f10c-11e8-9a73-659a2b748c01.png)
+
+
+* Tabela 14 - Métodos Classe Historico
+
+![tabelahistorico1](https://user-images.githubusercontent.com/39016439/48988411-86e73100-f10c-11e8-9745-11db10fb2a8f.png)
