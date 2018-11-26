@@ -73,11 +73,11 @@ Página destinada para as tabelas do diagrama de informações.
 
 * Tabela 11 - Classe Favorito
 
-![tabelafavorito](https://user-images.githubusercontent.com/39016439/48987993-ff002780-f109-11e8-9ef8-2584a0ebdbec.png)
+![tabelafavorito](https://user-images.githubusercontent.com/39016439/48988043-4b4b6780-f10a-11e8-90c5-bd774b5d039a.png)
 
 
 * Tabela 12 - Métodos Classe Favorito
 
-![tabelafavorito1](https://user-images.githubusercontent.com/39016439/48988004-193a0580-f10a-11e8-8880-75d48d7eaaa7.png)
+![tabelafavorito1](https://user-images.githubusercontent.com/39016439/48988065-6cac5380-f10a-11e8-9d4a-c4724247bffc.png)
 
 
