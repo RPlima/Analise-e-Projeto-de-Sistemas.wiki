@@ -70,3 +70,14 @@ Página destinada para as tabelas do diagrama de informações.
 
 ![tabelacliente1](https://user-images.githubusercontent.com/39016439/48987460-4ab0d200-f106-11e8-97e3-78980245eada.png)
 
+
+* Tabela 11 - Classe Favorito
+
+![tabelafavorito](https://user-images.githubusercontent.com/39016439/48987993-ff002780-f109-11e8-9ef8-2584a0ebdbec.png)
+
+
+* Tabela 12 - Métodos Classe Favorito
+
+![tabelafavorito1](https://user-images.githubusercontent.com/39016439/48988004-193a0580-f10a-11e8-8880-75d48d7eaaa7.png)
+
+
