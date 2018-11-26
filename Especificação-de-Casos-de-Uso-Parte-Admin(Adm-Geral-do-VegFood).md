@@ -134,6 +134,7 @@ Desejável | Não compromete as funcionalidades básicas do sistema, isto é, o 
 * O Campo desconto é obrigatório.
 * O Campo tempo do desconto é obrigatório.
 * O Campo descrição do desconto é obrigatório.
+* O Campo tipo desconto é obrigatório.
 
 **Ator(es):** Admin VegFood
 
