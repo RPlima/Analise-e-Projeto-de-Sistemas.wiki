@@ -73,7 +73,7 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 ![promotora](https://user-images.githubusercontent.com/32462258/47693330-0c43f800-dbd8-11e8-9aaf-6a6dbbb12bb9.png)
 
 **Questionário -** Durante a consumação dos Workshop's enquanto acontecia o coffee break de produtos veganos, foi disposto um totem que continha um questionário com perguntas para conhecer melhor os gostos e costumes dos participantes, além de alguns protótipos de tela que deveriam ser avaliados de acordo com a pergunta proposta no questionário.
-![totem](https://user-images.githubusercontent.com/32462258/47694028-c9cfea80-dbda-11e8-8d0c-c69e7a473be7.png) 
+![47694028-c9cfea80-dbda-11e8-8d0c-c69e7a473be7](https://user-images.githubusercontent.com/32462258/49189908-462f2800-f357-11e8-8802-c638af63ddee.png)
 
 [Link com o questionário (Usuários)](https://goo.gl/forms/waZIj9933e8oPQZV2)
 
@@ -87,10 +87,9 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 ![criaritem](https://user-images.githubusercontent.com/32462258/49189752-b9846a00-f356-11e8-823a-a9a6c3373d39.png)
 ![47694477-92623d80-dbdc-11e8-99ba-1937cecd9a0a](https://user-images.githubusercontent.com/32462258/49189753-b9846a00-f356-11e8-81d9-5e0781c9e917.png)
 ![47694925-7fe90380-dbde-11e8-8209-6eee2a3cbb99](https://user-images.githubusercontent.com/32462258/49189767-c99c4980-f356-11e8-9e7b-7f80611ec3e7.png)
-![Uploading
 ![47694924-7fe90380-dbde-11e8-8747-2caa69216db0](https://user-images.githubusercontent.com/32462258/49189782-d1f48480-f356-11e8-9192-7a471d1d88a8.png)
 ![47694480-92fad400-dbdc-11e8-9068-26e880c45f10](https://user-images.githubusercontent.com/32462258/49189783-d1f48480-f356-11e8-83d6-b80a3f7134ec.png)
-![telalogin](https://user-images.githubusercontent.com/32462258/49189812-f2bcda00-f356-11e8-9433-d55a3db57c9a.png)
+![telalogin](https://user-images.githubusercontent.com/32462258/49189893-39aacf80-f357-11e8-8c52-070a1267f945.png)
 
 
 
