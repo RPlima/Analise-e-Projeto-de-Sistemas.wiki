@@ -212,7 +212,7 @@ Página destinada para as tabelas do diagrama de informações.
 
 * Tabela 30 - Classe Cupom
 
-![classecupom](https://user-images.githubusercontent.com/39016439/49031327-c6576100-f190-11e8-88de-3b23d56f23a6.png)
+![classecupom](https://user-images.githubusercontent.com/39016439/49179794-38b77500-f33a-11e8-858b-8940698f368e.png)
 
 * Tabela 31 - Métodos Classe Cupom
 
