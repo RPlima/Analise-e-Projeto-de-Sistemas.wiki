@@ -82,14 +82,15 @@ Durante a aplicação do JAD foram realizadas dinâmicas de grupo com as partes 
 **Prototipação -** Como citado no tópico anterior, os protótipos foram apresentados durante a realização dos workshop's e estavam fixados nos questionários. Segue os protótipos apresentados:
 
 
-![admin](https://user-images.githubusercontent.com/32462258/47694477-92623d80-dbdc-11e8-99ba-1937cecd9a0a.png)
-![adminpedidos](https://user-images.githubusercontent.com/32462258/47694478-92fad400-dbdc-11e8-9b46-b5ddaad8e684.png)
-![criaritem](https://user-images.githubusercontent.com/32462258/47694479-92fad400-dbdc-11e8-8f1c-1d487a36dad6.png)
-![vegfood4](https://user-images.githubusercontent.com/32462258/47694925-7fe90380-dbde-11e8-8209-6eee2a3cbb99.png)
-![telalogin](https://user-images.githubusercontent.com/32462258/47694476-92623d80-dbdc-11e8-92a5-98404f094587.png)
-![fechamendopedido](https://user-images.githubusercontent.com/32462258/47694480-92fad400-dbdc-11e8-9068-26e880c45f10.png)
-![menuusuario](https://user-images.githubusercontent.com/32462258/47694481-93936a80-dbdc-11e8-908f-72d73d5cb0b5.png)
-![vegfood6](https://user-images.githubusercontent.com/32462258/47694924-7fe90380-dbde-11e8-8747-2caa69216db0.png)
+![admin](https://user-images.githubusercontent.com/32462258/49189750-b9846a00-f356-11e8-97b6-40ae91a98c0e.png)
+![adminpedidos](https://user-images.githubusercontent.com/32462258/49189751-b9846a00-f356-11e8-899e-294ea8b4a43c.png)
+![criaritem](https://user-images.githubusercontent.com/32462258/49189752-b9846a00-f356-11e8-823a-a9a6c3373d39.png)
+![47694477-92623d80-dbdc-11e8-99ba-1937cecd9a0a](https://user-images.githubusercontent.com/32462258/49189753-b9846a00-f356-11e8-81d9-5e0781c9e917.png)
+![47694925-7fe90380-dbde-11e8-8209-6eee2a3cbb99](https://user-images.githubusercontent.com/32462258/49189767-c99c4980-f356-11e8-9e7b-7f80611ec3e7.png)
+![Uploading
+![47694924-7fe90380-dbde-11e8-8747-2caa69216db0](https://user-images.githubusercontent.com/32462258/49189782-d1f48480-f356-11e8-9192-7a471d1d88a8.png)
+![47694480-92fad400-dbdc-11e8-9068-26e880c45f10](https://user-images.githubusercontent.com/32462258/49189783-d1f48480-f356-11e8-83d6-b80a3f7134ec.png)
+![telalogin](https://user-images.githubusercontent.com/32462258/49189812-f2bcda00-f356-11e8-9433-d55a3db57c9a.png)
 
 
 
