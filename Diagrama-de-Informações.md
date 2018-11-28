@@ -82,6 +82,14 @@ Página destinada para as tabelas do diagrama de informações.
 
 ![metodoreportarerro](https://user-images.githubusercontent.com/43248387/49035836-1805e880-f19d-11e8-80f3-c461588965db.PNG)
 
+* Tabela 15 - Classe Manter Manter Restaurante
+
+![classemanterrestau](https://user-images.githubusercontent.com/43248387/49178709-95656080-f337-11e8-8095-eead054b5792.PNG)
+
+* Tabela 16 - Método Classe Manter Restaurante
+
+![metodomanterresutau](https://user-images.githubusercontent.com/43248387/49178808-d9f0fc00-f337-11e8-8b7b-79073bc75976.PNG)
+
 # Sistema Cliente (Parte das vendas no aplicativo)
 
 ## 5. Cliente
