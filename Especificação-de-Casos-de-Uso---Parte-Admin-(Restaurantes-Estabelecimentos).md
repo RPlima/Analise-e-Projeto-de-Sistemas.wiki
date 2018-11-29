@@ -577,39 +577,6 @@ O campo logotipo é do tipo .png ou .jpg.
 1.1.2|O caso de uso se encerra.
 
 
-## UC01 - Analisar Fatura 
-**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
-
-**Regra de Negócio:** 
-*Terá uma lista de perguntas frequentes.
-*Apresentará o email para contato com o VegFood para caso o Admin deseje enviar outras dúvidas.
-
-**Ator:** Admin (Restaurante/Estabelecimento)
-
-**Pré-Condições:** 
-*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
-
-
-**Pós-Condições:** O software apresentar a listagem das faturas de forma resumida.
-
-
-## **Tabela 15 - Fluxos UC01**
-
-**ID** | **Fluxo Principal** |  
----------|------------|
-1|O software exibe uma lista de pedidos com o valor total de cada um e a forma de pagamento.
-2|O administrador verifica o valor total e a forma de pagamento de cada um.
-3|O caso de uso é encerrado.
-
-**ID** | **Fluxo Alternativo** |  
----------|------------|
-*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-
-**ID** | **Fluxo Exceção** |  
----------|------------|
-**1.1**|Ocorre falha na resposta do banco de dados ou na conexão.
-1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
-1.1.2|O caso de uso se encerra.
 
 
 
