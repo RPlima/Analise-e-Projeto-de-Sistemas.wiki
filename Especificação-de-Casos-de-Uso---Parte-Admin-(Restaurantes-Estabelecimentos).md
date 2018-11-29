@@ -458,6 +458,52 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 7.1.2|O caso de uso é encerrado.
 
+## UC09 - Manter Restaurante - Alterar Descrição e Logotipo
+**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa realizar a edição da descrição e(ou) logotipo do restaurante/estabelecimento.
+
+**Regra de Negócio:**
+O campo descrição é obrigatório, possui no mínimo 100 e no máximo 400 caracteres.
+O campo logotipo é do tipo .png ou .jpg.
+
+**Ator:** Admin (Restaurante/Estabelecimento)
+
+**Pré-Condições:** 
+*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
+
+
+**Pós-Condições:** O software realiza a edição referente a descrição e(ou) logotipo do restaurante/estabelecimento logado.
+
+
+## **Tabela 12 - Fluxos UC09**
+
+**ID** | **Fluxo Principal** |  
+---------|------------|
+1|O Admin escolhe no menu lateral o botão “Descrição e Logotipo”.
+2|O sistema busca a descrição e logotipo cadastrado referente ao restaurante logado.
+3|O sistema retorna a descrição e logotipo cadastrado.
+4|O ator clica em botão “Alterar a Descrição e Logotipo”.
+5|O sistema habilita para edição o campo correspondente ao retorno do banco de dados da descrição e logotipo do restaurante logado.
+6|O Admin edita o(s) campo(s).
+7|O sistema salva a edição da descrição e logotipo e mostra mensagem de editado com sucesso.
+8|O caso de uso é encerrado.
+
+**ID** | **Fluxo Alternativo** |  
+---------|------------|
+*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
+
+
+**ID** | **Fluxo Exceção** |  
+---------|------------|
+**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
+3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+3.1.2|O caso de uso é encerrado.
+**6.1**|O ator não preenche algum campo obrigatório.
+6.1.1|O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
+6.1.2|O caso de uso é encerrado.
+**7.1**|O sistema não consegue editar no banco de dados a informação.
+7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
+7.1.2|O caso de uso é encerrado.
+
 ## UC07 - Reportar Erro 
 **Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa enviar através do email disponibilizado o erro ocorrido ao utilizar o sistema.
 
@@ -564,52 +610,6 @@ O horário de funcionamento deve ser separado em horário de abertura e horário
 **1.1**|Ocorre falha na resposta do banco de dados ou na conexão.
 1.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
 1.1.2|O caso de uso se encerra.
-
-## UC09 - Manter Restaurante - Alterar Descrição e Logotipo
-**Descrição:** O objetivo é permitir que o administrador do restaurante/estabelecimento possa realizar a edição da descrição e(ou) logotipo do restaurante/estabelecimento.
-
-**Regra de Negócio:**
-O campo descrição é obrigatório, possui no mínimo 100 e no máximo 400 caracteres.
-O campo logotipo é do tipo .png ou .jpg.
-
-**Ator:** Admin (Restaurante/Estabelecimento)
-
-**Pré-Condições:** 
-*Estar autenticado no sistema do VegFood destinado para o Admin (Restaurante/Estabelecimento).
-
-
-**Pós-Condições:** O software realiza a edição referente a descrição e(ou) logotipo do restaurante/estabelecimento logado.
-
-
-## **Tabela 12 - Fluxos UC09**
-
-**ID** | **Fluxo Principal** |  
----------|------------|
-1|O Admin escolhe no menu lateral o botão “Descrição e Logotipo”.
-2|O sistema busca a descrição e logotipo cadastrado referente ao restaurante logado.
-3|O sistema retorna a descrição e logotipo cadastrado.
-4|O ator clica em botão “Alterar a Descrição e Logotipo”.
-5|O sistema habilita para edição o campo correspondente ao retorno do banco de dados da descrição e logotipo do restaurante logado.
-6|O Admin edita o(s) campo(s).
-7|O sistema salva a edição da descrição e logotipo e mostra mensagem de editado com sucesso.
-8|O caso de uso é encerrado.
-
-**ID** | **Fluxo Alternativo** |  
----------|------------|
-*-	|"A qualquer momento o Usuário pode fechar o sistema, deste modo, a aplicação cancela informações e encerra o caso de uso.|
-
-
-**ID** | **Fluxo Exceção** |  
----------|------------|
-**3.1**|Ocorre falha na resposta do banco de dados ou na conexão.
-3.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
-3.1.2|O caso de uso é encerrado.
-**6.1**|O ator não preenche algum campo obrigatório.
-6.1.1|O sistema retorna que algum campo obrigatório precisa ser preenchido obrigatoriamente.
-6.1.2|O caso de uso é encerrado.
-**7.1**|O sistema não consegue editar no banco de dados a informação.
-7.1.1|O sistema retorna uma mensagem que ocorreu problema de conexão com o banco de dados e pede para tentar novamente.
-7.1.2|O caso de uso é encerrado.
 
 
 
