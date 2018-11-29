@@ -559,9 +559,8 @@ O campo logotipo é do tipo .png ou .jpg.
 **ID** | **Fluxo Principal** |  
 ---------|------------|
 1|O software exibe uma lista de perguntas frequentes.
-2|O administrador seleciona uma das perguntas que tem dúvida.
-3|O administrador abre seu email e envia o erro para os Administradores do sistema.
-4|O caso de uso é encerrado.
+2|O administrador visualiza uma das perguntas que tem dúvida.
+3|O caso de uso é encerrado.
 
 **ID** | **Fluxo Alternativo** |  
 ---------|------------|
