@@ -5,7 +5,7 @@ Página destinada para a tabela do Diagrama de Atividades.
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-26/11/2018 | 1.0      | Incluída as tabelas |  Raphael Lima.
+26/11/2018 | 1.0      | Incluída as tabelas |  Raphael Lima e Estefani Fujimoto.
 
 
 ## Tabela 1 - Digrama de Atividades focado no Cliente.
